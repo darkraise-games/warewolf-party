@@ -1,0 +1,65 @@
+﻿mode,deck,games,pack,village,other,pack_pct,avg_rounds
+Native solo,All,2000,1404,551,45,70.2,3.14
+Native solo,alpha-werewolf,61,55,6,0,90.16,3.15
+Native solo,beauty-werewolf,62,40,21,1,64.52,3.69
+Native solo,classic,64,50,14,0,78.12,3.83
+Native solo,crossroads,49,36,13,0,73.47,4.18
+Native solo,cupid,64,44,16,4,68.75,3.36
+Native solo,cursed-villager,65,48,17,0,73.85,3.85
+Native solo,defender,61,41,20,0,67.21,3.79
+Native solo,diseased-villager,64,41,23,0,64.06,3.98
+Native solo,elder,62,49,13,0,79.03,3.95
+Native solo,fool,64,37,19,8,57.81,3.44
+Native solo,fortune-teller,61,42,19,0,68.85,3.79
+Native solo,guard,65,43,22,0,66.15,3.75
+Native solo,hunter,63,49,14,0,77.78,3.48
+Native solo,idiot,62,41,21,0,66.13,3.76
+Native solo,investigation,49,40,9,0,81.63,4.04
+Native solo,knight,64,43,21,0,67.19,3.5
+Native solo,little-girl,62,43,19,0,69.35,3.47
+Native solo,miller,63,42,21,0,66.67,3.76
+Native solo,pack-intrigue,49,46,3,0,93.88,3.12
+Native solo,protection,50,37,13,0,74.0,4.36
+Native solo,quick,429,320,109,0,74.59,1
+Native solo,tanner,65,37,20,8,56.92,3.62
+Native solo,twilight,50,47,3,0,94.0,4.34
+Native solo,vigilante,65,45,20,0,69.23,3.57
+Native solo,white-werewolf,61,3,34,24,4.92,4
+Native solo,witch,63,43,20,0,68.25,3.78
+Native solo,wolf-cub,63,42,21,0,66.67,3.71
+Web solo,All,2000,1068,847,85,53.4,3.91
+Web solo,alpha-werewolf,61,53,8,0,86.89,4.11
+Web solo,beauty-werewolf,62,32,30,0,51.61,5.03
+Web solo,classic,64,37,27,0,57.81,5.14
+Web solo,crossroads,49,33,16,0,67.35,5.71
+Web solo,cupid,64,26,32,6,40.62,4.53
+Web solo,cursed-villager,65,34,31,0,52.31,4.89
+Web solo,defender,61,29,32,0,47.54,5.1
+Web solo,diseased-villager,64,35,29,0,54.69,4.84
+Web solo,elder,62,29,33,0,46.77,4.77
+Web solo,fool,64,12,25,27,18.75,3.67
+Web solo,fortune-teller,61,35,26,0,57.38,4.69
+Web solo,guard,65,31,34,0,47.69,4.71
+Web solo,hunter,63,34,29,0,53.97,4.67
+Web solo,idiot,62,29,33,0,46.77,4.94
+Web solo,investigation,49,31,18,0,63.27,5.55
+Web solo,knight,64,34,30,0,53.12,3.77
+Web solo,little-girl,62,31,31,0,50.0,4.47
+Web solo,miller,63,30,33,0,47.62,4.76
+Web solo,pack-intrigue,49,40,9,0,81.63,5.02
+Web solo,protection,50,27,23,0,54.0,5.82
+Web solo,quick,429,276,153,0,64.34,1
+Web solo,tanner,65,12,13,40,18.46,3.09
+Web solo,twilight,50,38,12,0,76.0,6.28
+Web solo,vigilante,65,35,30,0,53.85,4.26
+Web solo,white-werewolf,61,3,46,12,4.92,4.28
+Web solo,witch,63,28,35,0,44.44,4.7
+Web solo,wolf-cub,63,34,29,0,53.97,4.63
+Matchmaking,All,243,155,88,0,63.79,3.78
+Matchmaking,classic,62,34,28,0,54.84,2.02
+Matchmaking,crossroads,60,41,19,0,68.33,8.28
+Matchmaking,quick,60,37,23,0,61.67,1
+Matchmaking,twilight,61,43,18,0,70.49,3.89
+Private rooms,All,250,190,60,0,76.0,4.14
+Private rooms,classic,125,97,28,0,77.6,4.23
+Private rooms,twilight,125,93,32,0,74.4,4.05

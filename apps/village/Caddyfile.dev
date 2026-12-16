@@ -1,0 +1,4 @@
+:17971 {
+    reverse_proxy /api/v1/* api:3000
+    reverse_proxy village:17971
+}

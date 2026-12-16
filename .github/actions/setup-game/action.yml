@@ -1,0 +1,26 @@
+name: Prepare Godot and Node
+description: Install the pinned workspace and Godot editor with Web templates on Linux
+runs:
+  using: composite
+  steps:
+    - uses: pnpm/action-setup@v4
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 22
+        cache: pnpm
+    - shell: bash
+      run: pnpm install --frozen-lockfile
+    - name: Install Godot 4.5.1
+      shell: bash
+      working-directory: ${{ runner.temp }}
+      run: |
+        url=https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable
+        curl -fsSL --retry 3 "${url}_linux.x86_64.zip" -o editor.zip
+        curl -fsSL --retry 3 "${url}_export_templates.tpz" -o templates.tpz
+        echo '02ec53d1cc7dbb9cc6355393c61b9ab43d1244751a124f10248a4802830788cd  editor.zip' | sha256sum -c -
+        echo '1998af37f1387684e2c211cdb483daf492fc64dc6b12096bddcdca25b6910c86  templates.tpz' | sha256sum -c -
+        unzip -q editor.zip
+        echo "GODOT_BIN=$PWD/Godot_v4.5.1-stable_linux.x86_64" >> "$GITHUB_ENV"
+        templates="$HOME/.local/share/godot/export_templates/4.5.1.stable"
+        mkdir -p "$templates"
+        unzip -qj templates.tpz 'templates/web*.zip' -d "$templates"

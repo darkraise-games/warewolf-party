@@ -1,0 +1,11 @@
+node_modules
+dist
+build
+.turbo
+coverage
+*.lock
+.superpowers
+.claude
+apps/godot/art
+apps/godot/.godot
+apps/godot/exports

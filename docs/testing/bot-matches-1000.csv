@@ -1,0 +1,1001 @@
+id,mode,seats,deck,clients,difficulty,seed,phase,round,steps,winner,reason,survivors_reported,actions,votes,searches,statements
+1,native,3,quick,1,0,730000,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+2,native,4,quick,1,1,730001,GAME_OVER,1,3,Werewolves,The pack prevailed.,,2,1,0,1
+3,native,5,quick,1,2,730002,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+4,native,6,wolf-cub,1,0,730003,GAME_OVER,2,9,Village,The village eliminated the pack.,,2,1,0,1
+5,native,7,knight,1,1,730004,GAME_OVER,2,9,Village,The village eliminated the pack.,,2,2,1,1
+6,native,8,wolf-cub,1,2,730005,GAME_OVER,2,9,Werewolves,The pack prevailed.,,2,1,1,1
+7,native,9,knight,1,0,730006,GAME_OVER,3,12,Werewolves,The pack prevailed.,,1,0,0,1
+8,native,10,tanner,1,1,730007,GAME_OVER,3,13,Village,The village eliminated the pack.,,3,3,0,2
+9,native,11,cursed-villager,1,2,730008,GAME_OVER,3,12,Werewolves,The pack prevailed.,,2,1,1,1
+10,native,12,protection,1,0,730009,GAME_OVER,6,25,Werewolves,The pack prevailed.,,1,1,1,1
+11,native,13,beauty-werewolf,1,1,730010,GAME_OVER,4,16,Werewolves,The pack prevailed.,,3,3,0,2
+12,native,14,idiot,1,2,730011,GAME_OVER,6,22,Werewolves,The pack prevailed.,,9,5,0,4
+13,native,15,cupid,1,0,730012,GAME_OVER,7,27,Werewolves,The pack prevailed.,,3,3,2,2
+14,native,16,diseased-villager,1,1,730013,GAME_OVER,4,18,Werewolves,The pack prevailed.,,6,6,4,4
+15,native,3,quick,1,2,730014,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+16,native,4,quick,1,0,730015,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+17,native,5,quick,1,1,730016,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+18,native,6,elder,1,2,730017,GAME_OVER,3,14,Village,The village eliminated the pack.,,6,6,3,3
+19,native,7,classic,1,0,730018,GAME_OVER,3,10,Werewolves,The pack prevailed.,,1,1,0,1
+20,native,8,elder,1,1,730019,GAME_OVER,2,9,Werewolves,The pack prevailed.,,2,2,0,2
+21,native,9,classic,1,2,730020,GAME_OVER,3,9,Werewolves,The pack prevailed.,,2,2,2,2
+22,native,10,guard,1,0,730021,GAME_OVER,3,14,Village,The village eliminated the pack.,,6,3,2,2
+23,native,11,vigilante,1,1,730022,GAME_OVER,4,15,Werewolves,The pack prevailed.,,5,4,0,3
+24,native,12,pack-intrigue,1,2,730023,GAME_OVER,3,11,Werewolves,The pack prevailed.,,2,2,0,2
+25,native,13,wolf-cub,1,0,730024,GAME_OVER,5,18,Werewolves,The pack prevailed.,,4,4,3,3
+26,native,14,knight,1,1,730025,GAME_OVER,6,27,Village,The village eliminated the pack.,,3,3,3,3
+27,native,15,tanner,1,2,730026,GAME_OVER,5,18,Village,The village eliminated the pack.,,1,1,0,1
+28,native,16,cursed-villager,1,0,730027,GAME_OVER,6,22,Werewolves,The pack prevailed.,,14,8,0,5
+29,native,3,quick,1,1,730028,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+30,native,4,quick,1,2,730029,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+31,native,5,quick,1,0,730030,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+32,native,6,defender,1,1,730031,GAME_OVER,3,11,Werewolves,The pack prevailed.,,2,2,0,2
+33,native,7,hunter,1,2,730032,GAME_OVER,3,8,Werewolves,The pack prevailed.,,6,3,2,2
+34,native,8,defender,1,0,730033,GAME_OVER,3,14,Village,The village eliminated the pack.,,5,5,3,3
+35,native,9,hunter,1,1,730034,GAME_OVER,2,7,Werewolves,The pack prevailed.,,2,1,0,1
+36,native,10,twilight,1,2,730035,GAME_OVER,3,9,Werewolves,The pack prevailed.,,3,3,0,3
+37,native,11,fool,1,0,730036,GAME_OVER,4,12,Werewolves,The pack prevailed.,,7,3,3,3
+38,native,12,little-girl,1,1,730037,GAME_OVER,4,17,Werewolves,The pack prevailed.,,5,2,2,2
+39,native,13,elder,1,2,730038,GAME_OVER,4,14,Werewolves,The pack prevailed.,,5,2,0,2
+40,native,14,classic,1,0,730039,GAME_OVER,7,24,Werewolves,The pack prevailed.,,2,1,0,1
+41,native,15,guard,1,1,730040,GAME_OVER,6,23,Village,The village eliminated the pack.,,5,4,4,4
+42,native,16,vigilante,1,2,730041,GAME_OVER,4,13,Werewolves,The pack prevailed.,,5,3,3,3
+43,native,3,quick,1,0,730042,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+44,native,4,quick,1,1,730043,GAME_OVER,1,3,Werewolves,The pack prevailed.,,2,1,0,1
+45,native,5,quick,1,2,730044,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+46,native,6,fortune-teller,1,0,730045,GAME_OVER,2,8,Werewolves,The pack prevailed.,,4,2,2,2
+47,native,7,witch,1,1,730046,GAME_OVER,1,5,Village,The village eliminated the pack.,,1,0,0,0
+48,native,8,fortune-teller,1,2,730047,GAME_OVER,3,11,Werewolves,The pack prevailed.,,6,3,0,3
+49,native,9,witch,1,0,730048,GAME_OVER,4,20,Village,The village eliminated the pack.,,7,7,4,4
+50,native,10,crossroads,1,1,730049,GAME_OVER,3,13,Werewolves,The pack prevailed.,,6,3,3,3
+51,native,11,miller,1,2,730050,GAME_OVER,4,19,Village,The village eliminated the pack.,,6,6,0,4
+52,native,12,white-werewolf,1,0,730051,GAME_OVER,5,18,White Werewolf,The White Werewolf stands alone.,,8,4,0,3
+53,native,13,defender,1,1,730052,GAME_OVER,5,21,Village,The village eliminated the pack.,,3,3,3,3
+54,native,14,hunter,1,2,730053,GAME_OVER,4,14,Village,The village eliminated the pack.,,6,3,2,2
+55,native,15,twilight,1,0,730054,GAME_OVER,6,24,Village,The village eliminated the pack.,,18,12,0,6
+56,native,16,fool,1,1,730055,GAME_OVER,4,15,FOOL,Iris won by execution.,,6,4,0,3
+57,native,3,quick,1,2,730056,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+58,native,4,quick,1,0,730057,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+59,native,5,quick,1,1,730058,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+60,native,6,idiot,1,2,730059,GAME_OVER,2,10,Village,The village eliminated the pack.,,3,2,0,1
+61,native,7,cupid,1,0,730060,GAME_OVER,1,5,Village,The village eliminated the pack.,,1,1,1,1
+62,native,8,idiot,1,1,730061,GAME_OVER,5,20,Village,The village eliminated the pack.,,7,6,4,4
+63,native,9,cupid,1,2,730062,GAME_OVER,3,14,Werewolves,The pack prevailed.,,3,2,0,1
+64,native,10,diseased-villager,1,0,730063,GAME_OVER,3,14,Werewolves,The pack prevailed.,,7,4,0,3
+65,native,11,investigation,1,1,730064,GAME_OVER,4,14,Werewolves,The pack prevailed.,,5,5,3,3
+66,native,12,alpha-werewolf,1,2,730065,GAME_OVER,3,8,Werewolves,The pack prevailed.,,5,2,2,2
+67,native,13,fortune-teller,1,0,730066,GAME_OVER,3,14,Village,The village eliminated the pack.,,5,5,0,3
+68,native,14,witch,1,1,730067,GAME_OVER,6,23,Werewolves,The pack prevailed.,,2,2,0,2
+69,native,15,crossroads,1,2,730068,GAME_OVER,6,18,Werewolves,The pack prevailed.,,2,2,2,2
+70,native,16,miller,1,0,730069,GAME_OVER,5,22,Werewolves,The pack prevailed.,,6,6,3,3
+71,native,3,quick,1,1,730070,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+72,native,4,quick,1,2,730071,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+73,native,5,quick,1,0,730072,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+74,native,6,knight,1,1,730073,GAME_OVER,2,10,Werewolves,The pack prevailed.,,5,3,2,2
+75,native,7,tanner,1,2,730074,GAME_OVER,1,4,Village,The village eliminated the pack.,,2,1,0,1
+76,native,8,knight,1,0,730075,GAME_OVER,2,8,Village,The village eliminated the pack.,,2,2,0,2
+77,native,9,tanner,1,1,730076,GAME_OVER,3,12,Village,The village eliminated the pack.,,3,3,3,3
+78,native,10,cursed-villager,1,2,730077,GAME_OVER,3,13,Werewolves,The pack prevailed.,,6,3,3,3
+79,native,11,protection,1,0,730078,GAME_OVER,4,13,Village,The village eliminated the pack.,,7,3,0,3
+80,native,12,beauty-werewolf,1,1,730079,GAME_OVER,4,12,Werewolves,The pack prevailed.,,8,4,0,3
+81,native,13,idiot,1,2,730080,GAME_OVER,5,17,Werewolves,The pack prevailed.,,1,1,1,1
+82,native,14,cupid,1,0,730081,GAME_OVER,6,27,Village,The village eliminated the pack.,,15,9,6,6
+83,native,15,diseased-villager,1,1,730082,GAME_OVER,6,26,Werewolves,The pack prevailed.,,2,2,0,2
+84,native,16,investigation,1,2,730083,GAME_OVER,6,23,Werewolves,The pack prevailed.,,5,5,0,4
+85,native,3,quick,1,0,730084,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+86,native,4,quick,1,1,730085,GAME_OVER,1,3,Werewolves,The pack prevailed.,,2,1,0,1
+87,native,5,quick,1,2,730086,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+88,native,6,classic,1,0,730087,GAME_OVER,3,10,Village,The village eliminated the pack.,,4,4,0,3
+89,native,7,guard,1,1,730088,GAME_OVER,3,14,Werewolves,The pack prevailed.,,8,5,3,3
+90,native,8,classic,1,2,730089,GAME_OVER,3,9,Werewolves,The pack prevailed.,,2,1,1,1
+91,native,9,guard,1,0,730090,GAME_OVER,3,14,Village,The village eliminated the pack.,,3,2,0,1
+92,native,10,vigilante,1,1,730091,GAME_OVER,2,9,Werewolves,The pack prevailed.,,1,1,0,1
+93,native,11,pack-intrigue,1,2,730092,GAME_OVER,3,11,Werewolves,The pack prevailed.,,7,3,2,2
+94,native,12,wolf-cub,1,0,730093,GAME_OVER,3,13,Werewolves,The pack prevailed.,,4,4,2,2
+95,native,13,knight,1,1,730094,GAME_OVER,3,13,Werewolves,The pack prevailed.,,0,0,0,1
+96,native,14,tanner,1,2,730095,GAME_OVER,3,13,Village,The village eliminated the pack.,,1,1,0,1
+97,native,15,cursed-villager,1,0,730096,GAME_OVER,7,25,Werewolves,The pack prevailed.,,6,5,3,3
+98,native,16,protection,1,1,730097,GAME_OVER,5,20,Werewolves,The pack prevailed.,,5,4,3,3
+99,native,3,quick,1,2,730098,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+100,native,4,quick,1,0,730099,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+101,native,5,quick,1,1,730100,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+102,native,6,hunter,1,2,730101,GAME_OVER,2,6,Werewolves,The pack prevailed.,,3,2,1,1
+103,native,7,diseased-villager,1,0,730102,GAME_OVER,3,12,Village,The village eliminated the pack.,,3,3,0,3
+104,native,8,hunter,1,1,730103,GAME_OVER,4,11,Werewolves,The pack prevailed.,,2,1,0,1
+105,native,9,twilight,1,2,730104,GAME_OVER,4,13,Village,The village eliminated the pack.,,7,4,3,3
+106,native,10,fool,1,0,730105,GAME_OVER,2,8,Village,The village eliminated the pack.,,4,2,2,2
+107,native,11,little-girl,1,1,730106,GAME_OVER,3,12,Village,The village eliminated the pack.,,3,3,0,3
+108,native,12,elder,1,2,730107,GAME_OVER,4,12,Werewolves,The pack prevailed.,,7,3,0,3
+109,native,13,classic,1,0,730108,GAME_OVER,4,10,Werewolves,The pack prevailed.,,3,3,3,3
+110,native,14,guard,1,1,730109,GAME_OVER,5,16,Werewolves,The pack prevailed.,,2,1,1,1
+111,native,15,vigilante,1,2,730110,GAME_OVER,5,18,Werewolves,The pack prevailed.,,1,0,0,0
+112,native,16,pack-intrigue,1,0,730111,GAME_OVER,4,18,Werewolves,The pack prevailed.,,2,2,0,1
+113,native,3,quick,1,1,730112,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+114,native,4,quick,1,2,730113,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+115,native,5,quick,1,0,730114,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+116,native,6,witch,1,1,730115,GAME_OVER,3,11,Werewolves,The pack prevailed.,,3,3,0,2
+117,native,7,cursed-villager,1,2,730116,GAME_OVER,3,12,Village,The village eliminated the pack.,,4,4,3,3
+118,native,8,witch,1,0,730117,GAME_OVER,3,13,Village,The village eliminated the pack.,,5,4,3,3
+119,native,9,crossroads,1,1,730118,GAME_OVER,3,14,Werewolves,The pack prevailed.,,3,3,0,2
+120,native,10,miller,1,2,730119,GAME_OVER,4,16,Werewolves,The pack prevailed.,,4,4,0,4
+121,native,11,white-werewolf,1,0,730120,GAME_OVER,2,9,Village,The village eliminated the pack.,,2,2,2,2
+122,native,12,defender,1,1,730121,GAME_OVER,4,19,Werewolves,The pack prevailed.,,8,5,3,3
+123,native,13,hunter,1,2,730122,GAME_OVER,6,21,Werewolves,The pack prevailed.,,8,5,0,3
+124,native,14,twilight,1,0,730123,GAME_OVER,5,18,Werewolves,The pack prevailed.,,3,3,0,2
+125,native,15,fool,1,1,730124,GAME_OVER,5,16,Werewolves,The pack prevailed.,,4,4,3,3
+126,native,16,little-girl,1,2,730125,GAME_OVER,6,20,Werewolves,The pack prevailed.,,4,3,3,3
+127,native,3,quick,1,0,730126,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+128,native,4,quick,1,1,730127,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+129,native,5,quick,1,2,730128,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+130,native,6,cupid,1,0,730129,GAME_OVER,2,10,Village,The village eliminated the pack.,,4,3,2,2
+131,native,7,vigilante,1,1,730130,GAME_OVER,2,10,Village,The village eliminated the pack.,,6,4,0,2
+132,native,8,cupid,1,2,730131,GAME_OVER,3,13,Werewolves,The pack prevailed.,,4,3,0,2
+133,native,9,diseased-villager,1,0,730132,GAME_OVER,4,17,Village,The village eliminated the pack.,,3,3,2,2
+134,native,10,investigation,1,1,730133,GAME_OVER,2,8,Werewolves,The pack prevailed.,,2,1,1,1
+135,native,11,alpha-werewolf,1,2,730134,GAME_OVER,3,9,Werewolves,The pack prevailed.,,4,2,0,2
+136,native,12,fortune-teller,1,0,730135,GAME_OVER,4,14,Werewolves,The pack prevailed.,,2,1,0,1
+137,native,13,witch,1,1,730136,GAME_OVER,6,24,Werewolves,The pack prevailed.,,6,6,5,5
+138,native,14,crossroads,1,2,730137,GAME_OVER,6,26,Werewolves,The pack prevailed.,,5,2,2,2
+139,native,15,miller,1,0,730138,GAME_OVER,6,24,Werewolves,The pack prevailed.,,9,5,0,4
+140,native,16,white-werewolf,1,1,730139,GAME_OVER,4,19,Village,The village eliminated the pack.,,9,3,0,3
+141,native,3,quick,1,2,730140,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+142,native,4,quick,1,0,730141,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+143,native,5,quick,1,1,730142,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+144,native,6,tanner,1,2,730143,GAME_OVER,3,10,Werewolves,The pack prevailed.,,5,3,0,2
+145,native,7,fool,1,0,730144,GAME_OVER,2,9,FOOL,Player won by execution.,,3,3,2,2
+146,native,8,tanner,1,1,730145,GAME_OVER,2,7,TANNER,Hazel won by execution.,,4,2,2,2
+147,native,9,cursed-villager,1,2,730146,GAME_OVER,4,15,Werewolves,The pack prevailed.,,1,1,0,1
+148,native,10,protection,1,0,730147,GAME_OVER,2,9,Village,The village eliminated the pack.,,5,3,0,2
+149,native,11,beauty-werewolf,1,1,730148,GAME_OVER,4,17,Village,The village eliminated the pack.,,1,1,1,1
+150,native,12,idiot,1,2,730149,GAME_OVER,3,11,Werewolves,The pack prevailed.,,1,1,1,1
+151,native,13,cupid,1,0,730150,GAME_OVER,4,15,Village,The village eliminated the pack.,,6,4,0,4
+152,native,14,diseased-villager,1,1,730151,GAME_OVER,5,18,Werewolves,The pack prevailed.,,4,4,0,4
+153,native,15,investigation,1,2,730152,GAME_OVER,5,22,Werewolves,The pack prevailed.,,10,6,4,4
+154,native,16,alpha-werewolf,1,0,730153,GAME_OVER,5,17,Werewolves,The pack prevailed.,,11,6,4,4
+155,native,3,quick,1,1,730154,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+156,native,4,quick,1,2,730155,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+157,native,5,quick,1,0,730156,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+158,native,6,guard,1,1,730157,GAME_OVER,2,8,Village,The village eliminated the pack.,,4,2,1,1
+159,native,7,miller,1,2,730158,GAME_OVER,1,4,Village,The village eliminated the pack.,,1,1,0,1
+160,native,8,guard,1,0,730159,GAME_OVER,4,15,Werewolves,The pack prevailed.,,3,1,0,1
+161,native,9,vigilante,1,1,730160,GAME_OVER,4,14,Village,The village eliminated the pack.,,3,3,2,2
+162,native,10,pack-intrigue,1,2,730161,GAME_OVER,2,10,Werewolves,The pack prevailed.,,4,2,1,1
+163,native,11,wolf-cub,1,0,730162,GAME_OVER,4,15,Werewolves,The pack prevailed.,,2,2,0,2
+164,native,12,knight,1,1,730163,GAME_OVER,4,18,Werewolves,The pack prevailed.,,7,7,0,4
+165,native,13,tanner,1,2,730164,GAME_OVER,2,9,TANNER,Flint won by execution.,,2,2,2,2
+166,native,14,cursed-villager,1,0,730165,GAME_OVER,5,20,Werewolves,The pack prevailed.,,5,4,3,3
+167,native,15,protection,1,1,730166,GAME_OVER,5,22,Werewolves,The pack prevailed.,,2,2,0,1
+168,native,16,beauty-werewolf,1,2,730167,GAME_OVER,7,30,Werewolves,The pack prevailed.,,11,5,0,5
+169,native,3,quick,1,0,730168,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+170,native,4,quick,1,1,730169,GAME_OVER,1,3,Village,The village eliminated the pack.,,2,1,0,1
+171,native,5,quick,1,2,730170,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+172,native,6,diseased-villager,1,0,730171,GAME_OVER,3,9,Werewolves,The pack prevailed.,,2,2,0,2
+173,native,7,little-girl,1,1,730172,GAME_OVER,2,6,Werewolves,The pack prevailed.,,2,1,1,1
+174,native,8,twilight,1,2,730173,GAME_OVER,2,6,Werewolves,The pack prevailed.,,1,1,1,1
+175,native,9,fool,1,0,730174,GAME_OVER,3,13,Village,The village eliminated the pack.,,3,3,0,3
+176,native,10,little-girl,1,1,730175,GAME_OVER,4,15,Werewolves,The pack prevailed.,,8,4,0,3
+177,native,11,elder,1,2,730176,GAME_OVER,5,15,Werewolves,The pack prevailed.,,4,4,4,4
+178,native,12,classic,1,0,730177,GAME_OVER,4,15,Werewolves,The pack prevailed.,,2,1,1,1
+179,native,13,guard,1,1,730178,GAME_OVER,5,15,Werewolves,The pack prevailed.,,8,4,0,4
+180,native,14,vigilante,1,2,730179,GAME_OVER,6,20,Werewolves,The pack prevailed.,,6,3,0,3
+181,native,15,pack-intrigue,1,0,730180,GAME_OVER,6,23,Village,The village eliminated the pack.,,2,2,2,2
+182,native,16,wolf-cub,1,1,730181,GAME_OVER,5,19,Werewolves,The pack prevailed.,,2,2,1,1
+183,native,3,quick,1,2,730182,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+184,native,4,quick,1,0,730183,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+185,native,5,quick,1,1,730184,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+186,native,6,cursed-villager,1,2,730185,GAME_OVER,1,5,Village,The village eliminated the pack.,,3,2,1,1
+187,native,7,white-werewolf,1,0,730186,GAME_OVER,5,18,Nobody,The village fell silent.,,2,2,0,1
+188,native,8,crossroads,1,1,730187,GAME_OVER,2,9,Werewolves,The pack prevailed.,,2,2,0,2
+189,native,9,miller,1,2,730188,GAME_OVER,3,13,Village,The village eliminated the pack.,,5,5,3,3
+190,native,10,white-werewolf,1,0,730189,GAME_OVER,3,13,Village,The village eliminated the pack.,,3,3,3,3
+191,native,11,defender,1,1,730190,GAME_OVER,5,21,Village,The village eliminated the pack.,,11,6,0,5
+192,native,12,hunter,1,2,730191,GAME_OVER,4,12,Werewolves,The pack prevailed.,,4,4,0,3
+193,native,13,twilight,1,0,730192,GAME_OVER,5,13,Werewolves,The pack prevailed.,,6,3,3,3
+194,native,14,fool,1,1,730193,GAME_OVER,6,25,Village,The village eliminated the pack.,,6,5,5,5
+195,native,15,little-girl,1,2,730194,GAME_OVER,5,18,Werewolves,The pack prevailed.,,2,2,0,1
+196,native,16,elder,1,0,730195,GAME_OVER,6,26,Werewolves,The pack prevailed.,,10,10,0,6
+197,native,3,quick,1,1,730196,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+198,native,4,quick,1,2,730197,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+199,native,5,quick,1,0,730198,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+200,native,6,vigilante,1,1,730199,GAME_OVER,2,9,Werewolves,The pack prevailed.,,2,2,0,2
+201,native,7,alpha-werewolf,1,2,730200,GAME_OVER,2,8,Werewolves,The pack prevailed.,,2,2,2,2
+202,native,8,diseased-villager,1,0,730201,GAME_OVER,1,6,Werewolves,The pack prevailed.,,3,2,1,1
+203,native,9,investigation,1,1,730202,GAME_OVER,4,14,Werewolves,The pack prevailed.,,2,1,0,1
+204,native,10,alpha-werewolf,1,2,730203,GAME_OVER,3,9,Werewolves,The pack prevailed.,,1,1,0,1
+205,native,11,fortune-teller,1,0,730204,GAME_OVER,5,25,Werewolves,The pack prevailed.,,1,1,1,1
+206,native,12,witch,1,1,730205,GAME_OVER,5,15,Werewolves,The pack prevailed.,,5,5,4,4
+207,native,13,crossroads,1,2,730206,GAME_OVER,4,16,Werewolves,The pack prevailed.,,1,1,0,1
+208,native,14,miller,1,0,730207,GAME_OVER,6,23,Werewolves,The pack prevailed.,,7,5,0,3
+209,native,15,white-werewolf,1,1,730208,GAME_OVER,6,20,White Werewolf,The White Werewolf stands alone.,,4,2,2,2
+210,native,16,defender,1,2,730209,GAME_OVER,4,14,Werewolves,The pack prevailed.,,4,4,4,4
+211,native,3,quick,1,0,730210,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+212,native,4,quick,1,1,730211,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+213,native,5,quick,1,2,730212,GAME_OVER,1,3,Werewolves,The pack prevailed.,,2,1,0,1
+214,native,6,fool,1,0,730213,GAME_OVER,1,5,Village,The village eliminated the pack.,,3,2,1,1
+215,native,7,beauty-werewolf,1,1,730214,GAME_OVER,2,6,Village,The village eliminated the pack.,,2,1,0,1
+216,native,8,cursed-villager,1,2,730215,GAME_OVER,3,10,Werewolves,The pack prevailed.,,1,1,0,1
+217,native,9,protection,1,0,730216,GAME_OVER,3,13,Werewolves,The pack prevailed.,,3,1,1,1
+218,native,10,beauty-werewolf,1,1,730217,GAME_OVER,4,18,Werewolves,The pack prevailed.,,3,1,1,1
+219,native,11,idiot,1,2,730218,GAME_OVER,4,15,Village,The village eliminated the pack.,,2,2,0,2
+220,native,12,cupid,1,0,730219,GAME_OVER,4,19,Werewolves,The pack prevailed.,,3,3,0,2
+221,native,13,diseased-villager,1,1,730220,GAME_OVER,5,20,Werewolves,The pack prevailed.,,9,5,4,4
+222,native,14,investigation,1,2,730221,GAME_OVER,5,16,Werewolves,The pack prevailed.,,4,4,4,4
+223,native,15,alpha-werewolf,1,0,730222,GAME_OVER,5,17,Werewolves,The pack prevailed.,,3,3,0,2
+224,native,16,fortune-teller,1,1,730223,GAME_OVER,5,14,Werewolves,The pack prevailed.,,9,4,0,4
+225,native,3,quick,1,2,730224,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+226,native,4,quick,1,0,730225,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+227,native,5,quick,1,1,730226,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+228,native,6,miller,1,2,730227,GAME_OVER,1,4,Village,The village eliminated the pack.,,2,1,0,1
+229,native,7,wolf-cub,1,0,730228,GAME_OVER,1,5,Village,The village eliminated the pack.,,2,1,1,1
+230,native,8,vigilante,1,1,730229,GAME_OVER,3,14,Village,The village eliminated the pack.,,5,5,3,3
+231,native,9,pack-intrigue,1,2,730230,GAME_OVER,2,8,Werewolves,The pack prevailed.,,1,1,0,1
+232,native,10,wolf-cub,1,0,730231,GAME_OVER,3,11,Village,The village eliminated the pack.,,3,1,0,1
+233,native,11,knight,1,1,730232,GAME_OVER,4,16,Werewolves,The pack prevailed.,,4,4,3,3
+234,native,12,tanner,1,2,730233,GAME_OVER,4,18,Werewolves,The pack prevailed.,,4,2,2,2
+235,native,13,cursed-villager,1,0,730234,GAME_OVER,6,22,Werewolves,The pack prevailed.,,5,5,0,4
+236,native,14,protection,1,1,730235,GAME_OVER,5,16,Werewolves,The pack prevailed.,,4,2,0,2
+237,native,15,beauty-werewolf,1,2,730236,GAME_OVER,6,25,Village,The village eliminated the pack.,,4,4,4,4
+238,native,16,idiot,1,0,730237,GAME_OVER,6,24,Village,The village eliminated the pack.,,8,8,6,6
+239,native,3,quick,1,1,730238,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+240,native,4,quick,1,2,730239,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+241,native,5,quick,1,0,730240,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+242,native,6,little-girl,1,1,730241,GAME_OVER,1,4,Village,The village eliminated the pack.,,2,1,1,1
+243,native,7,elder,1,2,730242,GAME_OVER,3,12,Werewolves,The pack prevailed.,,1,1,0,1
+244,native,8,fool,1,0,730243,GAME_OVER,3,10,Werewolves,The pack prevailed.,,6,3,0,2
+245,native,9,little-girl,1,1,730244,GAME_OVER,3,10,Werewolves,The pack prevailed.,,4,2,2,2
+246,native,10,elder,1,2,730245,GAME_OVER,5,22,Werewolves,The pack prevailed.,,7,7,5,5
+247,native,11,classic,1,0,730246,GAME_OVER,4,11,Werewolves,The pack prevailed.,,2,2,0,1
+248,native,12,guard,1,1,730247,GAME_OVER,5,17,Werewolves,The pack prevailed.,,10,5,0,4
+249,native,13,vigilante,1,2,730248,GAME_OVER,4,15,Werewolves,The pack prevailed.,,2,2,1,1
+250,native,14,pack-intrigue,1,0,730249,GAME_OVER,4,15,Werewolves,The pack prevailed.,,2,2,1,1
+251,native,15,wolf-cub,1,1,730250,GAME_OVER,6,21,Village,The village eliminated the pack.,,5,5,0,5
+252,native,16,knight,1,2,730251,GAME_OVER,6,18,Werewolves,The pack prevailed.,,2,2,0,2
+253,native,3,quick,1,0,730252,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+254,native,4,quick,1,1,730253,GAME_OVER,1,3,Werewolves,The pack prevailed.,,2,1,0,1
+255,native,5,quick,1,2,730254,GAME_OVER,1,3,Village,The village eliminated the pack.,,1,1,0,1
+256,native,6,white-werewolf,1,0,730255,GAME_OVER,4,15,Nobody,The village fell silent.,,2,1,0,1
+257,native,7,defender,1,1,730256,GAME_OVER,2,10,Werewolves,The pack prevailed.,,5,3,2,2
+258,native,8,miller,1,2,730257,GAME_OVER,2,9,Werewolves,The pack prevailed.,,2,2,2,2
+259,native,9,white-werewolf,1,0,730258,GAME_OVER,3,11,Village,The village eliminated the pack.,,2,2,0,2
+260,native,10,defender,1,1,730259,GAME_OVER,3,13,Village,The village eliminated the pack.,,7,4,0,3
+261,native,11,hunter,1,2,730260,GAME_OVER,4,12,Village,The village eliminated the pack.,,6,3,3,3
+262,native,12,twilight,1,0,730261,GAME_OVER,6,20,Village,The village eliminated the pack.,,8,8,6,6
+263,native,13,fool,1,1,730262,GAME_OVER,4,15,FOOL,Kit won by execution.,,4,4,0,3
+264,native,14,little-girl,1,2,730263,GAME_OVER,6,20,Werewolves,The pack prevailed.,,3,2,0,2
+265,native,15,elder,1,0,730264,GAME_OVER,6,25,Werewolves,The pack prevailed.,,3,3,2,2
+266,native,16,classic,1,1,730265,GAME_OVER,4,12,Werewolves,The pack prevailed.,,1,1,1,1
+267,native,3,quick,1,2,730266,GAME_OVER,1,3,Werewolves,The pack prevailed.,,1,1,0,1
+268,native,4,quick,1,0,730267,GAME_OVER,1,3,Werewolves,The pack prevailed.,,2,1,0,1
+269,native,5,quick,1,1,730268,GAME_OVER,1,3,Werewolves,The pack prevailed.,,2,1,0,1
+270,native,6,alpha-werewolf,1,2,730269,GAME_OVER,2,5,Werewolves,The pack prevailed.,,1,1,1,1
+271,native,7,fortune-teller,1,0,730270,GAME_OVER,2,9,Village,The village eliminated the pack.,,3,3,0,2
+272,native,8,investigation,1,1,730271,GAME_OVER,3,13,Village,The village eliminated the pack.,,4,4,0,3
+273,native,9,alpha-werewolf,1,2,730272,GAME_OVER,3,10,Werewolves,The pack prevailed.,,3,1,1,1
+274,native,10,fortune-teller,1,0,730273,GAME_OVER,3,11,Werewolves,The pack prevailed.,,2,2,1,1
+275,native,11,witch,1,1,730274,GAME_OVER,5,19,Werewolves,The pack prevailed.,,1,1,0,1
+276,native,12,crossroads,1,2,730275,GAME_OVER,5,18,Werewolves,The pack prevailed.,,9,5,0,4
+277,native,13,miller,1,0,730276,GAME_OVER,4,16,Werewolves,The pack prevailed.,,6,3,2,2
+278,native,14,white-werewolf,1,1,730277,GAME_OVER,7,26,Werewolves,The pack prevailed.,,4,4,3,3
+279,native,15,defender,1,2,730278,GAME_OVER,6,20,Werewolves,The pack prevailed.,,12,6,0,5
+280,native,16,hunter,1,0,730279,GAME_OVER,4,13,Werewolves,The pack prevailed.,,5,5,0,4
+281,web,3,quick,1,0,730280,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,1,1,1,1
+282,web,4,quick,1,1,730281,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,1,1,1,1
+283,web,5,quick,1,2,730282,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,1,1,0,1
+284,web,6,wolf-cub,1,0,730283,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,5,2,1,0,1
+285,web,7,knight,1,1,730284,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,1,0,1,1
+286,web,8,wolf-cub,1,2,730285,GAME_OVER,4,17,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,2,2,2,2
+287,web,9,knight,1,0,730286,GAME_OVER,2,8,VILLAGE,All werewolves have been eliminated.,4,4,2,0,2
+288,web,10,tanner,1,1,730287,GAME_OVER,2,8,TANNER,The resolved village vote eliminated the Tanner.,8,1,1,0,1
+289,web,11,cursed-villager,1,2,730288,GAME_OVER,7,27,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,6,6,5,5
+290,web,12,protection,1,0,730289,GAME_OVER,5,21,VILLAGE,All werewolves have been eliminated.,5,3,3,3,3
+291,web,13,beauty-werewolf,1,1,730290,GAME_OVER,6,25,VILLAGE,All werewolves have been eliminated.,2,12,6,0,6
+292,web,14,idiot,1,2,730291,GAME_OVER,8,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,7,7,0,7
+293,web,15,cupid,1,0,730292,GAME_OVER,5,22,VILLAGE,All werewolves have been eliminated.,7,8,4,4,4
+294,web,16,diseased-villager,1,1,730293,GAME_OVER,6,24,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,8,4,4,4
+295,web,3,quick,1,0,730294,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,1,1,0,1
+296,web,4,quick,1,1,730295,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,1,1,0,1
+297,web,5,quick,1,2,730296,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,5,2,1,1,1
+298,web,6,elder,1,0,730297,GAME_OVER,2,9,VILLAGE,All werewolves have been eliminated.,3,4,2,2,2
+299,web,7,classic,1,1,730298,GAME_OVER,3,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,0,0,0,0
+300,web,8,elder,1,2,730299,GAME_OVER,4,16,VILLAGE,All werewolves have been eliminated.,2,2,1,0,1
+301,web,9,classic,1,0,730300,GAME_OVER,6,17,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,12,6,5,5
+302,web,10,guard,1,1,730301,GAME_OVER,3,12,VILLAGE,All werewolves have been eliminated.,6,2,2,2,2
+303,web,11,vigilante,1,2,730302,GAME_OVER,5,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,4,4,0,4
+304,web,12,pack-intrigue,1,0,730303,GAME_OVER,4,16,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,4,4,0,4
+305,web,13,wolf-cub,1,1,730304,GAME_OVER,4,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,7,3,3,3
+306,web,14,knight,1,2,730305,GAME_OVER,4,16,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,3,2,2,2
+307,web,15,tanner,1,0,730306,GAME_OVER,3,12,TANNER,The resolved village vote eliminated the Tanner.,12,3,3,0,3
+308,web,16,cursed-villager,1,1,730307,GAME_OVER,6,24,VILLAGE,All werewolves have been eliminated.,8,10,5,0,5
+309,web,3,quick,1,0,730308,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,1,1,1,1
+310,web,4,quick,1,1,730309,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,1,1,1,1
+311,web,5,quick,1,2,730310,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,5,1,1,0,1
+312,web,6,defender,1,0,730311,GAME_OVER,2,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,1,2,1,0,1
+313,web,7,hunter,1,1,730312,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,2,1,1,1
+314,web,8,defender,1,2,730313,GAME_OVER,2,8,VILLAGE,All werewolves have been eliminated.,5,2,1,1,1
+315,web,9,hunter,1,0,730314,GAME_OVER,5,18,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,8,8,0,5
+316,web,10,twilight,1,1,730315,GAME_OVER,5,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,4,4,0,3
+317,web,11,fool,1,2,730316,GAME_OVER,3,12,FOOL,The primary village execution eliminated the Fool in round two or later.,8,6,3,3,3
+318,web,12,little-girl,1,0,730317,GAME_OVER,4,18,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,10,6,4,4
+319,web,13,elder,1,1,730318,GAME_OVER,8,33,VILLAGE,All werewolves have been eliminated.,2,5,5,0,5
+320,web,14,classic,1,2,730319,GAME_OVER,8,24,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,5,5,0,5
+321,web,15,guard,1,0,730320,GAME_OVER,9,37,VILLAGE,All werewolves have been eliminated.,3,3,3,3,3
+322,web,16,vigilante,1,1,730321,GAME_OVER,6,23,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,11,5,5,5
+323,web,3,quick,1,0,730322,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,1,1,0,1
+324,web,4,quick,1,1,730323,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,2,1,0,1
+325,web,5,quick,1,2,730324,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,2,1,1,1
+326,web,6,fortune-teller,1,0,730325,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,5,2,1,1,1
+327,web,7,witch,1,1,730326,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,6,1,1,0,1
+328,web,8,fortune-teller,1,2,730327,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,6,1,1,0,1
+329,web,9,witch,1,0,730328,GAME_OVER,2,8,VILLAGE,All werewolves have been eliminated.,6,2,2,2,2
+330,web,10,crossroads,1,1,730329,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,8,1,0,0,0
+331,web,11,miller,1,2,730330,GAME_OVER,3,12,VILLAGE,All werewolves have been eliminated.,7,3,3,0,3
+332,web,12,white-werewolf,1,0,730331,GAME_OVER,5,22,VILLAGE,All werewolves have been eliminated.,2,6,3,0,3
+333,web,13,defender,1,1,730332,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,4,4,4,4
+334,web,14,hunter,1,2,730333,GAME_OVER,8,25,VILLAGE,All werewolves have been eliminated.,1,1,1,1,1
+335,web,15,twilight,1,0,730334,GAME_OVER,7,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,2,1,0,1
+336,web,16,fool,1,1,730335,GAME_OVER,3,12,FOOL,The primary village execution eliminated the Fool in round two or later.,11,3,3,0,3
+337,web,3,quick,1,0,730336,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,1,1,1,1
+338,web,4,quick,1,1,730337,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,1,1,1,1
+339,web,5,quick,1,2,730338,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,5,1,1,0,1
+340,web,6,idiot,1,0,730339,GAME_OVER,2,9,VILLAGE,All werewolves have been eliminated.,2,2,1,0,1
+341,web,7,cupid,1,1,730340,GAME_OVER,2,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,1,1,1,1
+342,web,8,idiot,1,2,730341,GAME_OVER,3,14,VILLAGE,All werewolves have been eliminated.,2,7,4,3,3
+343,web,9,cupid,1,0,730342,GAME_OVER,3,14,VILLAGE,All werewolves have been eliminated.,3,2,2,0,2
+344,web,10,diseased-villager,1,1,730343,GAME_OVER,6,23,VILLAGE,All werewolves have been eliminated.,1,3,3,0,3
+345,web,11,investigation,1,2,730344,GAME_OVER,7,29,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,4,4,4,4
+346,web,12,alpha-werewolf,1,0,730345,GAME_OVER,6,26,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,7,6,5,5
+347,web,13,fortune-teller,1,1,730346,GAME_OVER,6,25,VILLAGE,All werewolves have been eliminated.,3,5,2,0,2
+348,web,14,witch,1,2,730347,GAME_OVER,7,27,VILLAGE,All werewolves have been eliminated.,3,10,5,0,5
+349,web,15,crossroads,1,0,730348,GAME_OVER,8,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,3,2,2,2
+350,web,16,miller,1,1,730349,GAME_OVER,5,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,1,1,1,1
+351,web,3,quick,1,0,730350,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,1,1,0,1
+352,web,4,quick,1,1,730351,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,1,1,0,1
+353,web,5,quick,1,2,730352,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,1,1,1,1
+354,web,6,knight,1,0,730353,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,3,0,0,1,1
+355,web,7,tanner,1,1,730354,GAME_OVER,1,4,TANNER,The resolved village vote eliminated the Tanner.,6,1,1,0,1
+356,web,8,knight,1,2,730355,GAME_OVER,1,4,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,1,0,0,1
+357,web,9,tanner,1,0,730356,GAME_OVER,3,12,VILLAGE,All werewolves have been eliminated.,5,3,3,3,3
+358,web,10,cursed-villager,1,1,730357,GAME_OVER,4,16,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,3,3,3,3
+359,web,11,protection,1,2,730358,GAME_OVER,4,16,VILLAGE,All werewolves have been eliminated.,6,4,4,0,4
+360,web,12,beauty-werewolf,1,0,730359,GAME_OVER,4,17,VILLAGE,All werewolves have been eliminated.,4,3,1,0,1
+361,web,13,idiot,1,1,730360,GAME_OVER,10,40,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,1,6,3,3,3
+362,web,14,cupid,1,2,730361,GAME_OVER,4,17,VILLAGE,All werewolves have been eliminated.,8,3,3,3,3
+363,web,15,diseased-villager,1,0,730362,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,0,0,0,0
+364,web,16,investigation,1,1,730363,GAME_OVER,10,42,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,6,6,0,5
+365,web,3,quick,1,0,730364,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,1,1,1,1
+366,web,4,quick,1,1,730365,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,1,1,1,1
+367,web,5,quick,1,2,730366,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,1,1,0,1
+368,web,6,classic,1,0,730367,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,1,1,0,1
+369,web,7,guard,1,1,730368,GAME_OVER,3,13,VILLAGE,All werewolves have been eliminated.,2,6,3,2,2
+370,web,8,classic,1,2,730369,GAME_OVER,3,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,4,4,3,3
+371,web,9,guard,1,0,730370,GAME_OVER,4,17,VILLAGE,All werewolves have been eliminated.,4,5,5,0,4
+372,web,10,vigilante,1,1,730371,GAME_OVER,4,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,3,3,0,3
+373,web,11,pack-intrigue,1,2,730372,GAME_OVER,6,23,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,1,6,5,5,5
+374,web,12,wolf-cub,1,0,730373,GAME_OVER,4,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,5,2,1,1,1
+375,web,13,knight,1,1,730374,GAME_OVER,4,17,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,0,0,0,1
+376,web,14,tanner,1,2,730375,GAME_OVER,3,12,TANNER,The resolved village vote eliminated the Tanner.,10,2,2,0,2
+377,web,15,cursed-villager,1,0,730376,GAME_OVER,5,21,VILLAGE,All werewolves have been eliminated.,6,5,5,5,5
+378,web,16,protection,1,1,730377,GAME_OVER,5,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,9,4,4,4
+379,web,3,quick,1,0,730378,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,1,1,0,1
+380,web,4,quick,1,1,730379,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,1,1,0,1
+381,web,5,quick,1,2,730380,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,2,1,1,1
+382,web,6,hunter,1,0,730381,GAME_OVER,2,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,3,3,2,2
+383,web,7,diseased-villager,1,1,730382,GAME_OVER,2,9,VILLAGE,All werewolves have been eliminated.,3,2,2,0,2
+384,web,8,hunter,1,2,730383,GAME_OVER,4,13,VILLAGE,All werewolves have been eliminated.,1,5,4,0,4
+385,web,9,twilight,1,0,730384,GAME_OVER,4,12,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,2,1,1,1
+386,web,10,fool,1,1,730385,GAME_OVER,3,13,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,3,2,2,2
+387,web,11,little-girl,1,2,730386,GAME_OVER,3,12,VILLAGE,All werewolves have been eliminated.,6,3,3,0,3
+388,web,12,elder,1,0,730387,GAME_OVER,7,30,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,7,7,0,6
+389,web,13,classic,1,1,730388,GAME_OVER,7,22,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,8,4,4,4
+390,web,14,guard,1,2,730389,GAME_OVER,5,21,VILLAGE,All werewolves have been eliminated.,6,4,4,4,4
+391,web,15,vigilante,1,0,730390,GAME_OVER,6,27,VILLAGE,All werewolves have been eliminated.,2,8,8,0,6
+392,web,16,pack-intrigue,1,1,730391,GAME_OVER,8,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,6,6,0,6
+393,web,3,quick,1,0,730392,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,1,1,1,1
+394,web,4,quick,1,1,730393,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,2,1,1,1
+395,web,5,quick,1,2,730394,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,5,1,1,0,1
+396,web,6,witch,1,0,730395,GAME_OVER,1,5,VILLAGE,All werewolves have been eliminated.,5,2,2,0,1
+397,web,7,cursed-villager,1,1,730396,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,4,3,1,1,1
+398,web,8,witch,1,2,730397,GAME_OVER,4,17,VILLAGE,All werewolves have been eliminated.,2,4,2,2,2
+399,web,9,crossroads,1,0,730398,GAME_OVER,3,12,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,3,3,0,2
+400,web,10,miller,1,1,730399,GAME_OVER,5,20,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,5,5,0,4
+401,hosted,3,quick,3,0,730400,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,2,2
+402,hosted,4,quick,2,1,730401,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,3,2,2,2
+403,hosted,5,quick,3,2,730402,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,3,3,0,2
+404,hosted,6,wolf-cub,6,0,730403,GAME_OVER,2,9,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,16,9,0,4
+405,hosted,7,knight,2,1,730404,GAME_OVER,2,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,5,4,2,4
+406,hosted,8,wolf-cub,4,2,730405,GAME_OVER,4,18,VILLAGE,All werewolves have been eliminated.,2,21,13,8,8
+407,hosted,9,knight,9,0,730406,GAME_OVER,4,16,VILLAGE,All werewolves have been eliminated.,2,34,23,0,6
+408,hosted,10,tanner,2,1,730407,GAME_OVER,3,12,TANNER,The resolved village vote eliminated the Tanner.,6,6,6,0,6
+409,hosted,11,cursed-villager,6,2,730408,GAME_OVER,5,20,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,19,15,7,7
+410,hosted,12,protection,12,0,730409,GAME_OVER,8,35,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,134,103,14,14
+411,hosted,13,beauty-werewolf,2,1,730410,GAME_OVER,6,24,VILLAGE,All werewolves have been eliminated.,4,16,10,0,10
+412,hosted,14,idiot,7,2,730411,GAME_OVER,8,33,VILLAGE,All werewolves have been eliminated.,3,66,45,0,16
+413,hosted,15,cupid,15,0,730412,GAME_OVER,8,35,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,119,101,14,14
+414,hosted,16,diseased-villager,2,1,730413,GAME_OVER,8,34,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,12,10,10,10
+415,hosted,3,quick,2,0,730414,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,2,2,0,2
+416,hosted,4,quick,4,1,730415,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,5,4,0,2
+417,hosted,5,quick,2,2,730416,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,3,2,2,2
+418,hosted,6,elder,3,0,730417,GAME_OVER,3,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,12,11,5,5
+419,hosted,7,classic,7,1,730418,GAME_OVER,4,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,24,17,0,6
+420,hosted,8,elder,2,2,730419,GAME_OVER,3,12,VILLAGE,All werewolves have been eliminated.,4,5,4,0,4
+421,hosted,9,classic,5,0,730420,GAME_OVER,7,26,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,61,44,14,14
+422,hosted,10,guard,10,1,730421,GAME_OVER,6,25,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,71,50,10,10
+423,hosted,11,vigilante,2,2,730422,GAME_OVER,4,15,VILLAGE,All werewolves have been eliminated.,4,5,4,0,4
+424,hosted,12,pack-intrigue,6,0,730423,GAME_OVER,5,22,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,30,19,0,10
+425,hosted,13,wolf-cub,13,1,730424,GAME_OVER,2,8,VILLAGE,All werewolves have been eliminated.,10,31,23,4,4
+426,hosted,14,knight,2,2,730425,GAME_OVER,5,19,VILLAGE,All werewolves have been eliminated.,5,2,1,2,2
+427,hosted,15,tanner,8,0,730426,GAME_OVER,7,32,VILLAGE,All werewolves have been eliminated.,6,82,74,0,14
+428,hosted,16,cursed-villager,16,1,730427,GAME_OVER,6,26,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,132,101,0,12
+429,hosted,3,quick,2,0,730428,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,2,2,2,2
+430,hosted,4,quick,2,1,730429,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,3,2,2,2
+431,hosted,5,quick,5,2,730430,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,6,5,0,2
+432,hosted,6,defender,2,0,730431,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,5,2,2,0,2
+433,hosted,7,hunter,4,1,730432,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,7,3,2,2
+434,hosted,8,defender,8,2,730433,GAME_OVER,5,24,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,1,63,46,10,10
+435,hosted,9,hunter,2,0,730434,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,5,6,4,0,4
+436,hosted,10,twilight,5,1,730435,GAME_OVER,4,14,VILLAGE,All werewolves have been eliminated.,5,30,27,0,8
+437,hosted,11,fool,11,2,730436,GAME_OVER,5,21,FOOL,The primary village execution eliminated the Fool in round two or later.,4,48,35,10,10
+438,hosted,12,little-girl,2,0,730437,GAME_OVER,5,22,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,13,11,9,9
+439,hosted,13,elder,7,1,730438,GAME_OVER,4,17,VILLAGE,All werewolves have been eliminated.,5,25,17,0,8
+440,hosted,14,classic,14,2,730439,GAME_OVER,10,32,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,166,131,0,18
+441,hosted,15,guard,2,0,730440,GAME_OVER,8,30,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,11,6,6,6
+442,hosted,16,vigilante,8,1,730441,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,26,21,10,10
+443,hosted,3,quick,3,0,730442,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+444,hosted,4,quick,2,1,730443,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,3,2,0,2
+445,hosted,5,quick,3,2,730444,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,4,3,2,2
+446,hosted,6,fortune-teller,6,0,730445,GAME_OVER,1,5,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,8,3,2,2
+447,hosted,7,witch,2,1,730446,GAME_OVER,3,12,VILLAGE,All werewolves have been eliminated.,2,3,3,0,3
+448,hosted,8,fortune-teller,4,2,730447,GAME_OVER,2,8,VILLAGE,All werewolves have been eliminated.,5,11,6,0,4
+449,hosted,9,witch,9,0,730448,GAME_OVER,4,17,VILLAGE,All werewolves have been eliminated.,4,48,36,6,6
+450,hosted,10,crossroads,2,1,730449,GAME_OVER,4,16,VILLAGE,All werewolves have been eliminated.,3,12,6,6,6
+451,hosted,11,miller,6,2,730450,GAME_OVER,6,24,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,20,18,0,11
+452,hosted,12,white-werewolf,12,0,730451,GAME_OVER,7,32,WHITE_WEREWOLF,The White Werewolf is the last survivor.,1,97,74,0,14
+453,hosted,13,defender,2,1,730452,GAME_OVER,8,32,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,24,16,14,14
+454,hosted,14,hunter,7,2,730453,GAME_OVER,5,16,VILLAGE,All werewolves have been eliminated.,6,38,25,10,10
+455,hosted,15,twilight,15,0,730454,GAME_OVER,8,30,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,157,129,0,16
+456,hosted,16,fool,2,1,730455,GAME_OVER,4,17,FOOL,The primary village execution eliminated the Fool in round two or later.,10,10,6,0,6
+457,hosted,3,quick,2,0,730456,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,2,2
+458,hosted,4,quick,4,1,730457,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,5,4,2,2
+459,hosted,5,quick,2,2,730458,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,5,2,2,0,2
+460,hosted,6,idiot,3,0,730459,GAME_OVER,2,9,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,7,4,0,3
+461,hosted,7,cupid,7,1,730460,GAME_OVER,2,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,18,11,4,4
+462,hosted,8,idiot,2,2,730461,GAME_OVER,2,10,VILLAGE,All werewolves have been eliminated.,4,4,4,3,3
+463,hosted,9,cupid,5,0,730462,GAME_OVER,4,16,LOVERS,The mixed-alignment lovers are the final two survivors.,2,15,10,0,6
+464,hosted,10,diseased-villager,10,1,730463,GAME_OVER,4,18,VILLAGE,All werewolves have been eliminated.,2,45,34,0,8
+465,hosted,11,investigation,2,2,730464,GAME_OVER,3,12,VILLAGE,All werewolves have been eliminated.,7,5,5,5,5
+466,hosted,12,alpha-werewolf,6,0,730465,GAME_OVER,3,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,15,11,4,4
+467,hosted,13,fortune-teller,13,1,730466,GAME_OVER,6,28,VILLAGE,All werewolves have been eliminated.,2,101,79,0,12
+468,hosted,14,witch,2,2,730467,GAME_OVER,6,24,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,8,8,0,8
+469,hosted,15,crossroads,8,0,730468,GAME_OVER,9,37,VILLAGE,All werewolves have been eliminated.,4,72,57,16,16
+470,hosted,16,miller,16,1,730469,GAME_OVER,7,27,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,102,70,12,12
+471,hosted,3,quick,2,0,730470,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,0,2
+472,hosted,4,quick,2,1,730471,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,3,2,0,2
+473,hosted,5,quick,5,2,730472,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,6,5,2,2
+474,hosted,6,knight,2,0,730473,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,2,1,2,2
+475,hosted,7,tanner,4,1,730474,GAME_OVER,1,5,TANNER,The resolved village vote eliminated the Tanner.,6,10,8,0,2
+476,hosted,8,knight,8,2,730475,GAME_OVER,2,10,VILLAGE,All werewolves have been eliminated.,2,22,13,0,4
+477,hosted,9,tanner,2,0,730476,GAME_OVER,4,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,3,8,8,6,6
+478,hosted,10,cursed-villager,5,1,730477,GAME_OVER,2,9,VILLAGE,All werewolves have been eliminated.,5,13,9,4,4
+479,hosted,11,protection,11,2,730478,GAME_OVER,4,20,VILLAGE,All werewolves have been eliminated.,4,78,60,0,8
+480,hosted,12,beauty-werewolf,2,0,730479,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,6,4,0,4
+481,hosted,13,idiot,7,1,730480,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,7,36,24,10,10
+482,hosted,14,cupid,14,2,730481,GAME_OVER,8,37,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,116,91,16,16
+483,hosted,15,diseased-villager,2,0,730482,GAME_OVER,6,25,VILLAGE,All werewolves have been eliminated.,6,9,8,0,8
+484,hosted,16,investigation,8,1,730483,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,42,33,0,10
+485,hosted,3,quick,3,0,730484,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,2,2
+486,hosted,4,quick,2,1,730485,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,2,2,2,2
+487,hosted,5,quick,3,2,730486,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,4,3,0,2
+488,hosted,6,classic,6,0,730487,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,4,8,5,0,2
+489,hosted,7,guard,2,1,730488,GAME_OVER,3,11,VILLAGE,All werewolves have been eliminated.,1,4,3,3,3
+490,hosted,8,classic,4,2,730489,GAME_OVER,3,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,21,12,6,6
+491,hosted,9,guard,9,0,730490,GAME_OVER,3,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,35,23,0,6
+492,hosted,10,vigilante,2,1,730491,GAME_OVER,4,16,VILLAGE,All werewolves have been eliminated.,3,8,5,0,5
+493,hosted,11,pack-intrigue,6,2,730492,GAME_OVER,6,24,VILLAGE,All werewolves have been eliminated.,2,33,23,10,10
+494,hosted,12,wolf-cub,12,0,730493,GAME_OVER,5,20,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,76,58,8,8
+495,hosted,13,knight,2,1,730494,GAME_OVER,7,27,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,11,11,0,10
+496,hosted,14,tanner,7,2,730495,GAME_OVER,7,28,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,47,28,0,12
+497,hosted,15,cursed-villager,15,0,730496,GAME_OVER,8,39,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,1,154,132,16,16
+498,hosted,16,protection,2,1,730497,GAME_OVER,6,24,VILLAGE,All werewolves have been eliminated.,6,11,8,8,8
+499,hosted,3,quick,2,0,730498,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,0,2
+500,hosted,4,quick,4,1,730499,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,5,4,0,2
+501,hosted,5,quick,2,2,730500,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,5,3,2,2,2
+502,hosted,6,hunter,3,0,730501,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,4,6,3,2,2
+503,hosted,7,diseased-villager,7,1,730502,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,6,10,7,0,2
+504,hosted,8,hunter,2,2,730503,GAME_OVER,4,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,5,4,0,4
+505,hosted,9,twilight,5,0,730504,GAME_OVER,4,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,17,12,6,6
+506,hosted,10,fool,10,1,730505,GAME_OVER,4,17,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,56,41,6,6
+507,hosted,11,little-girl,2,2,730506,GAME_OVER,4,17,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,5,5,0,5
+508,hosted,12,elder,6,0,730507,GAME_OVER,6,25,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,29,25,0,10
+509,hosted,13,classic,13,1,730508,GAME_OVER,7,22,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,100,77,12,12
+510,hosted,14,guard,2,2,730509,GAME_OVER,8,33,VILLAGE,All werewolves have been eliminated.,3,15,8,8,8
+511,hosted,15,vigilante,8,0,730510,GAME_OVER,7,28,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,55,41,0,12
+512,hosted,16,pack-intrigue,16,1,730511,GAME_OVER,10,48,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,187,152,0,20
+513,hosted,3,quick,2,0,730512,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,2,2
+514,hosted,4,quick,2,1,730513,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,2,2,2,2
+515,hosted,5,quick,5,2,730514,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,6,5,0,2
+516,hosted,6,witch,2,0,730515,GAME_OVER,2,9,VILLAGE,All werewolves have been eliminated.,4,7,5,0,3
+517,hosted,7,cursed-villager,4,1,730516,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,1,28,20,8,8
+518,hosted,8,witch,8,2,730517,GAME_OVER,4,17,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,38,27,8,8
+519,hosted,9,crossroads,2,0,730518,GAME_OVER,3,12,VILLAGE,All werewolves have been eliminated.,3,8,4,0,4
+520,hosted,10,miller,5,1,730519,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,35,28,0,10
+521,hosted,11,white-werewolf,11,2,730520,GAME_OVER,5,22,VILLAGE,All werewolves have been eliminated.,3,64,53,10,10
+522,hosted,12,defender,2,0,730521,GAME_OVER,7,28,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,3,10,10,8,8
+523,hosted,13,hunter,7,1,730522,GAME_OVER,6,20,VILLAGE,All werewolves have been eliminated.,4,55,41,0,12
+524,hosted,14,twilight,14,2,730523,GAME_OVER,7,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,122,95,0,12
+525,hosted,15,fool,2,0,730524,GAME_OVER,2,8,FOOL,The primary village execution eliminated the Fool in round two or later.,12,4,4,4,4
+526,hosted,16,little-girl,8,1,730525,GAME_OVER,8,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,48,31,13,13
+527,hosted,3,quick,3,0,730526,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+528,hosted,4,quick,2,1,730527,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,2,2,0,2
+529,hosted,5,quick,3,2,730528,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,4,3,2,2
+530,hosted,6,cupid,6,0,730529,GAME_OVER,1,6,VILLAGE,All werewolves have been eliminated.,1,9,4,2,2
+531,hosted,7,vigilante,2,1,730530,GAME_OVER,2,7,VILLAGE,All werewolves have been eliminated.,3,5,2,0,2
+532,hosted,8,cupid,4,2,730531,GAME_OVER,2,10,VILLAGE,All werewolves have been eliminated.,4,11,7,0,4
+533,hosted,9,diseased-villager,9,0,730532,GAME_OVER,5,24,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,70,53,10,10
+534,hosted,10,investigation,2,1,730533,GAME_OVER,5,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,1,9,7,7,7
+535,hosted,11,alpha-werewolf,6,2,730534,GAME_OVER,4,17,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,15,11,0,6
+536,hosted,12,fortune-teller,12,0,730535,GAME_OVER,5,22,VILLAGE,All werewolves have been eliminated.,2,62,41,0,10
+537,hosted,13,witch,2,1,730536,GAME_OVER,7,29,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,3,19,9,9,9
+538,hosted,14,crossroads,7,2,730537,GAME_OVER,8,30,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,47,33,13,13
+539,hosted,15,miller,15,0,730538,GAME_OVER,6,30,VILLAGE,All werewolves have been eliminated.,4,125,112,0,12
+540,hosted,16,white-werewolf,2,1,730539,GAME_OVER,9,36,WHITE_WEREWOLF,The White Werewolf is the last survivor.,1,13,8,0,8
+541,hosted,3,quick,2,0,730540,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,2,2
+542,hosted,4,quick,4,1,730541,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,5,4,2,2
+543,hosted,5,quick,2,2,730542,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,2,2,0,2
+544,hosted,6,tanner,3,0,730543,GAME_OVER,1,4,TANNER,The resolved village vote eliminated the Tanner.,5,5,3,0,2
+545,hosted,7,fool,7,1,730544,GAME_OVER,2,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,24,17,4,4
+546,hosted,8,tanner,2,2,730545,GAME_OVER,2,8,TANNER,The resolved village vote eliminated the Tanner.,6,6,4,4,4
+547,hosted,9,cursed-villager,5,0,730546,GAME_OVER,3,15,VILLAGE,All werewolves have been eliminated.,4,18,15,0,5
+548,hosted,10,protection,10,1,730547,GAME_OVER,5,20,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,55,37,0,8
+549,hosted,11,beauty-werewolf,2,2,730548,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,9,7,7,7
+550,hosted,12,idiot,6,0,730549,GAME_OVER,7,30,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,3,35,24,11,11
+551,hosted,13,cupid,13,1,730550,GAME_OVER,7,32,VILLAGE,All werewolves have been eliminated.,2,100,80,0,14
+552,hosted,14,diseased-villager,2,2,730551,GAME_OVER,7,27,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,8,6,0,6
+553,hosted,15,investigation,8,0,730552,GAME_OVER,8,34,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,69,51,16,16
+554,hosted,16,alpha-werewolf,16,1,730553,GAME_OVER,12,58,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,279,232,24,24
+555,hosted,3,quick,2,0,730554,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,0,2
+556,hosted,4,quick,2,1,730555,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,3,2,0,2
+557,hosted,5,quick,5,2,730556,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,6,5,2,2
+558,hosted,6,guard,2,0,730557,GAME_OVER,2,7,VILLAGE,All werewolves have been eliminated.,4,8,4,2,2
+559,hosted,7,miller,4,1,730558,GAME_OVER,3,11,VILLAGE,All werewolves have been eliminated.,1,12,7,0,4
+560,hosted,8,guard,8,2,730559,GAME_OVER,2,9,VILLAGE,All werewolves have been eliminated.,5,27,19,0,4
+561,hosted,9,vigilante,2,0,730560,GAME_OVER,2,8,VILLAGE,All werewolves have been eliminated.,6,5,3,3,3
+562,hosted,10,pack-intrigue,5,1,730561,GAME_OVER,2,10,VILLAGE,All werewolves have been eliminated.,5,15,10,4,4
+563,hosted,11,wolf-cub,11,2,730562,GAME_OVER,5,22,VILLAGE,All werewolves have been eliminated.,3,54,41,0,10
+564,hosted,12,knight,2,0,730563,GAME_OVER,3,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,5,6,4,0,4
+565,hosted,13,tanner,7,1,730564,GAME_OVER,2,9,TANNER,The resolved village vote eliminated the Tanner.,10,25,19,4,4
+566,hosted,14,cursed-villager,14,2,730565,GAME_OVER,7,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,1,98,79,14,14
+567,hosted,15,protection,2,0,730566,GAME_OVER,7,29,VILLAGE,All werewolves have been eliminated.,6,12,6,0,6
+568,hosted,16,beauty-werewolf,8,1,730567,GAME_OVER,8,33,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,53,50,0,14
+569,hosted,3,quick,3,0,730568,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,2,2
+570,hosted,4,quick,2,1,730569,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,3,2,2,2
+571,hosted,5,quick,3,2,730570,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,4,3,0,2
+572,hosted,6,diseased-villager,6,0,730571,GAME_OVER,2,7,VILLAGE,All werewolves have been eliminated.,2,13,6,0,2
+573,hosted,7,little-girl,2,1,730572,GAME_OVER,3,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,9,4,4,4
+574,hosted,8,twilight,4,2,730573,GAME_OVER,5,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,10,8,5,5
+575,hosted,9,fool,9,0,730574,GAME_OVER,3,12,VILLAGE,All werewolves have been eliminated.,4,33,23,0,4
+576,hosted,10,little-girl,2,1,730575,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,13,8,0,6
+577,hosted,11,elder,6,2,730576,GAME_OVER,7,29,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,1,24,15,9,9
+578,hosted,12,classic,12,0,730577,GAME_OVER,6,22,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,87,70,12,12
+579,hosted,13,guard,2,1,730578,GAME_OVER,6,25,VILLAGE,All werewolves have been eliminated.,4,7,4,0,4
+580,hosted,14,vigilante,7,2,730579,GAME_OVER,3,10,VILLAGE,All werewolves have been eliminated.,8,17,11,0,4
+581,hosted,15,pack-intrigue,15,0,730580,GAME_OVER,7,33,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,124,104,14,14
+582,hosted,16,wolf-cub,2,1,730581,GAME_OVER,5,20,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,5,5,5,5
+583,hosted,3,quick,2,0,730582,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,0,2
+584,hosted,4,quick,4,1,730583,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,5,4,0,2
+585,hosted,5,quick,2,2,730584,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,3,2,2,2
+586,hosted,6,cursed-villager,3,0,730585,GAME_OVER,2,9,VILLAGE,All werewolves have been eliminated.,3,10,8,4,4
+587,hosted,7,white-werewolf,7,1,730586,GAME_OVER,3,12,WHITE_WEREWOLF,The White Werewolf is the last survivor.,1,22,15,0,4
+588,hosted,8,crossroads,2,2,730587,GAME_OVER,4,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,12,6,0,6
+589,hosted,9,miller,5,0,730588,GAME_OVER,4,18,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,25,20,8,8
+590,hosted,10,white-werewolf,10,1,730589,GAME_OVER,3,13,VILLAGE,All werewolves have been eliminated.,4,33,23,6,6
+591,hosted,11,defender,2,2,730590,GAME_OVER,7,28,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,16,11,0,11
+592,hosted,12,hunter,6,0,730591,GAME_OVER,7,23,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,43,36,0,14
+593,hosted,13,twilight,13,1,730592,GAME_OVER,6,18,VILLAGE,All werewolves have been eliminated.,4,79,57,12,12
+594,hosted,14,fool,2,2,730593,GAME_OVER,6,25,FOOL,The primary village execution eliminated the Fool in round two or later.,4,9,8,8,8
+595,hosted,15,little-girl,8,0,730594,GAME_OVER,10,44,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,71,64,0,20
+596,hosted,16,elder,16,1,730595,GAME_OVER,7,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,151,117,0,14
+597,hosted,3,quick,2,0,730596,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,2,2
+598,hosted,4,quick,2,1,730597,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,2,2,2,2
+599,hosted,5,quick,5,2,730598,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,6,5,0,2
+600,hosted,6,vigilante,2,0,730599,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,3,1,0,1
+601,hosted,7,alpha-werewolf,4,1,730600,GAME_OVER,3,13,VILLAGE,All werewolves have been eliminated.,2,14,12,5,5
+602,hosted,8,diseased-villager,8,2,730601,GAME_OVER,3,13,VILLAGE,All werewolves have been eliminated.,3,35,26,6,6
+603,hosted,9,investigation,2,0,730602,GAME_OVER,4,17,VILLAGE,All werewolves have been eliminated.,2,5,4,0,4
+604,hosted,10,alpha-werewolf,5,1,730603,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,14,10,0,2
+605,hosted,11,fortune-teller,11,2,730604,GAME_OVER,5,24,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,68,54,10,10
+606,hosted,12,witch,2,0,730605,GAME_OVER,6,26,VILLAGE,All werewolves have been eliminated.,2,17,11,10,10
+607,hosted,13,crossroads,7,1,730606,GAME_OVER,8,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,29,24,0,12
+608,hosted,14,miller,14,2,730607,GAME_OVER,6,25,VILLAGE,All werewolves have been eliminated.,4,84,69,0,12
+609,hosted,15,white-werewolf,2,0,730608,GAME_OVER,7,28,WHITE_WEREWOLF,The White Werewolf is the last survivor.,1,7,7,7,7
+610,hosted,16,defender,8,1,730609,GAME_OVER,10,41,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,77,43,20,20
+611,hosted,3,quick,3,0,730610,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+612,hosted,4,quick,2,1,730611,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,3,2,0,2
+613,hosted,5,quick,3,2,730612,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,5,3,3,2,2
+614,hosted,6,fool,6,0,730613,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,5,9,6,2,2
+615,hosted,7,beauty-werewolf,2,1,730614,GAME_OVER,1,5,VILLAGE,All werewolves have been eliminated.,4,3,2,0,2
+616,hosted,8,cursed-villager,4,2,730615,GAME_OVER,3,13,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,6,3,0,3
+617,hosted,9,protection,9,0,730616,GAME_OVER,4,17,VILLAGE,All werewolves have been eliminated.,2,45,30,8,8
+618,hosted,10,beauty-werewolf,2,1,730617,GAME_OVER,4,15,VILLAGE,All werewolves have been eliminated.,4,10,6,6,6
+619,hosted,11,idiot,6,2,730618,GAME_OVER,4,18,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,3,21,14,0,7
+620,hosted,12,cupid,12,0,730619,GAME_OVER,6,27,VILLAGE,All werewolves have been eliminated.,2,83,61,0,10
+621,hosted,13,diseased-villager,2,1,730620,GAME_OVER,7,28,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,6,6,6,6
+622,hosted,14,investigation,7,2,730621,GAME_OVER,8,35,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,63,44,16,16
+623,hosted,15,alpha-werewolf,15,0,730622,GAME_OVER,8,33,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,117,96,0,14
+624,hosted,16,fortune-teller,2,1,730623,GAME_OVER,5,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,6,5,0,5
+625,hosted,3,quick,2,0,730624,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,2,2
+626,hosted,4,quick,4,1,730625,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,5,4,2,2
+627,hosted,5,quick,2,2,730626,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,3,2,0,2
+628,hosted,6,miller,3,0,730627,GAME_OVER,2,7,VILLAGE,All werewolves have been eliminated.,3,10,6,0,2
+629,hosted,7,wolf-cub,7,1,730628,GAME_OVER,3,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,21,12,4,4
+630,hosted,8,vigilante,2,2,730629,GAME_OVER,4,15,VILLAGE,All werewolves have been eliminated.,2,8,5,5,5
+631,hosted,9,pack-intrigue,5,0,730630,GAME_OVER,2,9,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,14,10,0,4
+632,hosted,10,wolf-cub,10,1,730631,GAME_OVER,3,13,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,25,16,0,6
+633,hosted,11,knight,2,2,730632,GAME_OVER,5,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,9,9,7,7
+634,hosted,12,tanner,6,0,730633,GAME_OVER,5,23,VILLAGE,All werewolves have been eliminated.,5,55,44,10,10
+635,hosted,13,cursed-villager,13,1,730634,GAME_OVER,7,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,5,111,89,0,12
+636,hosted,14,protection,2,2,730635,GAME_OVER,8,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,11,7,0,7
+637,hosted,15,beauty-werewolf,8,0,730636,GAME_OVER,6,25,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,40,31,12,12
+638,hosted,16,idiot,16,1,730637,GAME_OVER,10,48,VILLAGE,All werewolves have been eliminated.,4,212,185,20,20
+639,hosted,3,quick,2,0,730638,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,0,2
+640,hosted,4,quick,2,1,730639,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,3,2,0,2
+641,hosted,5,quick,5,2,730640,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,6,5,2,2
+642,hosted,6,little-girl,2,0,730641,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,3,2,0,0,0
+643,hosted,7,elder,4,1,730642,GAME_OVER,3,12,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,14,12,0,4
+644,hosted,8,fool,8,2,730643,GAME_OVER,4,16,VILLAGE,All werewolves have been eliminated.,2,31,21,0,8
+645,hosted,9,little-girl,2,0,730644,GAME_OVER,3,13,VILLAGE,All werewolves have been eliminated.,2,5,2,2,2
+646,hosted,10,elder,5,1,730645,GAME_OVER,4,17,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,12,10,7,7
+647,hosted,11,classic,11,2,730646,GAME_OVER,7,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,86,69,0,12
+648,hosted,12,guard,2,0,730647,GAME_OVER,6,26,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,19,10,0,9
+649,hosted,13,vigilante,7,1,730648,GAME_OVER,5,22,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,38,31,10,10
+650,hosted,14,pack-intrigue,14,2,730649,GAME_OVER,6,26,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,100,75,12,12
+651,hosted,15,wolf-cub,2,0,730650,GAME_OVER,7,30,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,7,7,0,6
+652,hosted,16,knight,8,1,730651,GAME_OVER,3,12,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,30,21,0,4
+653,hosted,3,quick,3,0,730652,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,2,2
+654,hosted,4,quick,2,1,730653,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,2,2,2,2
+655,hosted,5,quick,3,2,730654,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,3,3,0,2
+656,hosted,6,white-werewolf,6,0,730655,GAME_OVER,1,5,VILLAGE,All werewolves have been eliminated.,5,15,12,0,2
+657,hosted,7,defender,2,1,730656,GAME_OVER,3,12,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,4,2,2,2
+658,hosted,8,miller,4,2,730657,GAME_OVER,4,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,20,10,6,6
+659,hosted,9,white-werewolf,9,0,730658,GAME_OVER,4,16,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,33,24,0,6
+660,hosted,10,defender,2,1,730659,GAME_OVER,4,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,5,4,0,3
+661,hosted,11,hunter,6,2,730660,GAME_OVER,5,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,29,17,8,8
+662,hosted,12,twilight,12,0,730661,GAME_OVER,7,23,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,102,77,14,14
+663,hosted,13,fool,2,1,730662,GAME_OVER,7,29,FOOL,The primary village execution eliminated the Fool in round two or later.,2,8,5,0,5
+664,hosted,14,little-girl,7,2,730663,GAME_OVER,6,22,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,43,26,0,10
+665,hosted,15,elder,15,0,730664,GAME_OVER,8,36,VILLAGE,All werewolves have been eliminated.,6,158,137,16,16
+666,hosted,16,classic,2,1,730665,GAME_OVER,5,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,11,7,7,7
+667,hosted,3,quick,2,0,730666,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,2,2,0,2
+668,hosted,4,quick,4,1,730667,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,5,4,0,2
+669,hosted,5,quick,2,2,730668,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,3,2,2,2
+670,hosted,6,alpha-werewolf,3,0,730669,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,3,2,0,0,0
+671,hosted,7,fortune-teller,7,1,730670,GAME_OVER,3,12,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,28,18,0,4
+672,hosted,8,investigation,2,2,730671,GAME_OVER,3,13,VILLAGE,All werewolves have been eliminated.,2,7,6,0,6
+673,hosted,9,alpha-werewolf,5,0,730672,GAME_OVER,4,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,21,11,6,6
+674,hosted,10,fortune-teller,10,1,730673,GAME_OVER,4,20,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,60,47,8,8
+675,hosted,11,witch,2,2,730674,GAME_OVER,4,16,VILLAGE,All werewolves have been eliminated.,6,10,6,0,6
+676,hosted,12,crossroads,6,0,730675,GAME_OVER,6,24,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,37,30,0,10
+677,hosted,13,miller,13,1,730676,GAME_OVER,7,33,VILLAGE,All werewolves have been eliminated.,2,114,92,14,14
+678,hosted,14,white-werewolf,2,2,730677,GAME_OVER,6,26,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,11,9,8,8
+679,hosted,15,defender,8,0,730678,GAME_OVER,6,23,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,49,31,0,10
+680,hosted,16,hunter,16,1,730679,GAME_OVER,6,22,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,133,103,0,12
+681,hosted,3,quick,2,0,730680,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,2,2,2,2
+682,hosted,4,quick,2,1,730681,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,2,2,2,2
+683,hosted,5,quick,5,2,730682,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,5,6,5,0,2
+684,hosted,6,beauty-werewolf,2,0,730683,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,4,3,2,0,2
+685,hosted,7,idiot,4,1,730684,GAME_OVER,1,5,VILLAGE,All werewolves have been eliminated.,5,7,4,2,2
+686,hosted,8,protection,8,2,730685,GAME_OVER,2,9,VILLAGE,All werewolves have been eliminated.,4,23,12,4,4
+687,hosted,9,beauty-werewolf,2,0,730686,GAME_OVER,5,24,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,10,10,0,7
+688,hosted,10,idiot,5,1,730687,GAME_OVER,4,18,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,19,14,0,8
+689,hosted,11,cupid,11,2,730688,GAME_OVER,2,9,VILLAGE,All werewolves have been eliminated.,7,27,19,4,4
+690,hosted,12,diseased-villager,2,0,730689,GAME_OVER,3,13,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,9,6,6,6
+691,hosted,13,investigation,7,1,730690,GAME_OVER,8,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,39,32,0,14
+692,hosted,14,alpha-werewolf,14,2,730691,GAME_OVER,8,32,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,118,85,0,14
+693,hosted,15,fortune-teller,2,0,730692,GAME_OVER,8,35,VILLAGE,All werewolves have been eliminated.,3,21,12,9,9
+694,hosted,16,witch,8,1,730693,GAME_OVER,8,33,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,52,39,15,15
+695,hosted,3,quick,3,0,730694,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+696,hosted,4,quick,2,1,730695,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,3,2,0,2
+697,hosted,5,quick,3,2,730696,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,4,3,2,2
+698,hosted,6,wolf-cub,6,0,730697,GAME_OVER,3,13,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,31,22,4,4
+699,hosted,7,knight,2,1,730698,GAME_OVER,2,7,VILLAGE,All werewolves have been eliminated.,2,6,2,0,2
+700,hosted,8,pack-intrigue,4,2,730699,GAME_OVER,2,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,18,14,0,4
+701,matched,6,classic,6,1,730700,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,4,13,10,0,2
+702,matched,3,quick,3,1,730701,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+703,matched,8,twilight,8,1,730702,GAME_OVER,3,9,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,31,20,0,6
+704,matched,16,crossroads,16,1,730703,GAME_OVER,5,23,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,106,79,0,10
+705,matched,6,classic,6,1,730704,GAME_OVER,3,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,18,10,0,4
+706,matched,3,quick,3,1,730705,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+707,matched,8,twilight,8,1,730706,GAME_OVER,3,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,38,27,0,6
+708,matched,16,crossroads,16,1,730707,GAME_OVER,12,54,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,217,175,0,24
+709,matched,6,classic,6,1,730708,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+710,matched,3,quick,3,1,730709,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+711,matched,8,twilight,8,1,730710,GAME_OVER,5,18,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,64,50,0,10
+712,matched,16,crossroads,16,1,730711,GAME_OVER,10,45,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,180,143,0,20
+713,matched,6,classic,6,1,730712,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,4,13,10,0,2
+714,matched,3,quick,3,1,730713,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+715,matched,8,twilight,8,1,730714,GAME_OVER,6,18,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,61,46,0,10
+716,matched,16,crossroads,16,1,730715,GAME_OVER,10,40,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,125,96,0,18
+717,matched,6,classic,6,1,730716,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,2,13,8,0,4
+718,matched,3,quick,3,1,730717,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+719,matched,8,twilight,8,1,730718,GAME_OVER,6,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,75,57,0,10
+720,matched,16,crossroads,16,1,730719,GAME_OVER,9,38,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,133,96,0,18
+721,matched,6,classic,6,1,730720,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,17,13,0,4
+722,matched,3,quick,3,1,730721,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+723,matched,8,twilight,8,1,730722,GAME_OVER,4,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,28,17,0,6
+724,matched,16,crossroads,16,1,730723,GAME_OVER,5,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,79,52,0,8
+725,matched,6,classic,6,1,730724,GAME_OVER,3,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,33,25,0,6
+726,matched,3,quick,3,1,730725,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+727,matched,8,twilight,8,1,730726,GAME_OVER,4,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,43,29,0,6
+728,matched,16,crossroads,16,1,730727,GAME_OVER,8,36,VILLAGE,All werewolves have been eliminated.,2,128,100,0,16
+729,matched,6,classic,6,1,730728,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,4,13,10,0,2
+730,matched,3,quick,3,1,730729,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+731,matched,8,twilight,8,1,730730,GAME_OVER,4,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,42,29,0,6
+732,matched,16,crossroads,16,1,730731,GAME_OVER,6,25,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,111,81,0,10
+733,matched,6,classic,6,1,730732,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+734,matched,3,quick,3,1,730733,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+735,matched,8,twilight,8,1,730734,GAME_OVER,4,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,44,34,0,8
+736,matched,16,crossroads,16,1,730735,GAME_OVER,8,37,VILLAGE,All werewolves have been eliminated.,3,146,114,0,16
+737,matched,6,classic,6,1,730736,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,18,13,0,4
+738,matched,3,quick,3,1,730737,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+739,matched,8,twilight,8,1,730738,GAME_OVER,4,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,33,24,0,6
+740,matched,16,crossroads,16,1,730739,GAME_OVER,6,28,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,117,90,0,12
+741,matched,6,classic,6,1,730740,GAME_OVER,3,10,VILLAGE,All werewolves have been eliminated.,3,24,17,0,6
+742,matched,3,quick,3,1,730741,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+743,matched,8,twilight,8,1,730742,GAME_OVER,3,9,VILLAGE,All werewolves have been eliminated.,4,30,20,0,6
+744,matched,16,crossroads,16,1,730743,GAME_OVER,9,37,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,136,99,0,16
+745,matched,6,classic,6,1,730744,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,14,8,0,4
+746,matched,3,quick,3,1,730745,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+747,matched,8,twilight,8,1,730746,GAME_OVER,4,13,VILLAGE,All werewolves have been eliminated.,3,46,33,0,8
+748,matched,16,crossroads,16,1,730747,GAME_OVER,9,44,VILLAGE,All werewolves have been eliminated.,4,193,160,0,18
+749,matched,6,classic,6,1,730748,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,2,13,8,0,4
+750,matched,3,quick,3,1,730749,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+751,matched,8,twilight,8,1,730750,GAME_OVER,4,13,VILLAGE,All werewolves have been eliminated.,2,40,26,0,8
+752,matched,16,crossroads,16,1,730751,GAME_OVER,6,28,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,131,108,0,12
+753,matched,6,classic,6,1,730752,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,14,8,0,4
+754,matched,3,quick,3,1,730753,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+755,matched,8,twilight,8,1,730754,GAME_OVER,4,13,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,42,30,0,8
+756,matched,16,crossroads,16,1,730755,GAME_OVER,10,42,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,164,129,0,18
+757,matched,6,classic,6,1,730756,GAME_OVER,3,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,22,16,0,4
+758,matched,3,quick,3,1,730757,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+759,matched,8,twilight,8,1,730758,GAME_OVER,4,13,VILLAGE,All werewolves have been eliminated.,2,35,26,0,8
+760,matched,16,crossroads,16,1,730759,GAME_OVER,7,34,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,5,161,130,0,14
+761,matched,6,classic,6,1,730760,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,2,13,8,0,4
+762,matched,3,quick,3,1,730761,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+763,matched,8,twilight,8,1,730762,GAME_OVER,3,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,33,25,0,6
+764,matched,16,crossroads,16,1,730763,GAME_OVER,11,49,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,225,191,0,20
+765,matched,6,classic,6,1,730764,GAME_OVER,2,7,VILLAGE,All werewolves have been eliminated.,2,16,11,0,4
+766,matched,3,quick,3,1,730765,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+767,matched,8,twilight,8,1,730766,GAME_OVER,5,17,VILLAGE,All werewolves have been eliminated.,2,54,39,0,10
+768,matched,16,crossroads,16,1,730767,GAME_OVER,11,48,VILLAGE,All werewolves have been eliminated.,1,177,140,0,20
+769,matched,6,classic,6,1,730768,GAME_OVER,3,11,VILLAGE,All werewolves have been eliminated.,2,33,25,0,6
+770,matched,3,quick,3,1,730769,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+771,matched,8,twilight,8,1,730770,GAME_OVER,4,13,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,42,30,0,8
+772,matched,16,crossroads,16,1,730771,GAME_OVER,11,49,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,196,158,0,22
+773,matched,6,classic,6,1,730772,GAME_OVER,3,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,21,14,0,4
+774,matched,3,quick,3,1,730773,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+775,matched,8,twilight,8,1,730774,GAME_OVER,3,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,30,20,0,4
+776,matched,16,crossroads,16,1,730775,GAME_OVER,6,28,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,136,106,0,12
+777,matched,6,classic,6,1,730776,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,18,13,0,4
+778,matched,3,quick,3,1,730777,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+779,matched,8,twilight,8,1,730778,GAME_OVER,3,10,VILLAGE,All werewolves have been eliminated.,3,32,24,0,6
+780,matched,16,crossroads,16,1,730779,GAME_OVER,8,34,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,122,93,0,16
+781,matched,6,classic,6,1,730780,GAME_OVER,2,7,VILLAGE,All werewolves have been eliminated.,2,16,11,0,4
+782,matched,3,quick,3,1,730781,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+783,matched,8,twilight,8,1,730782,GAME_OVER,4,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,61,46,0,8
+784,matched,16,crossroads,16,1,730783,GAME_OVER,6,27,VILLAGE,All werewolves have been eliminated.,10,137,115,0,12
+785,matched,6,classic,6,1,730784,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,4,8,5,0,2
+786,matched,3,quick,3,1,730785,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+787,matched,8,twilight,8,1,730786,GAME_OVER,3,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,46,35,0,6
+788,matched,16,crossroads,16,1,730787,GAME_OVER,10,47,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,184,153,0,20
+789,matched,6,classic,6,1,730788,GAME_OVER,4,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,25,16,0,6
+790,matched,3,quick,3,1,730789,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+791,matched,8,twilight,8,1,730790,GAME_OVER,4,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,35,21,0,6
+792,matched,16,crossroads,16,1,730791,GAME_OVER,7,30,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,163,126,0,12
+793,matched,6,classic,6,1,730792,GAME_OVER,2,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,21,16,0,4
+794,matched,3,quick,3,1,730793,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+795,matched,8,twilight,8,1,730794,GAME_OVER,5,16,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,59,42,0,8
+796,matched,16,crossroads,16,1,730795,GAME_OVER,7,31,VILLAGE,All werewolves have been eliminated.,4,113,90,0,14
+797,matched,6,classic,6,1,730796,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,4,8,5,0,2
+798,matched,3,quick,3,1,730797,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+799,matched,8,twilight,8,1,730798,GAME_OVER,4,15,VILLAGE,All werewolves have been eliminated.,4,57,46,0,8
+800,matched,16,crossroads,16,1,730799,GAME_OVER,7,30,VILLAGE,All werewolves have been eliminated.,4,107,86,0,14
+801,matched,6,classic,6,1,730800,GAME_OVER,2,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,22,16,0,4
+802,matched,3,quick,3,1,730801,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+803,matched,8,twilight,8,1,730802,GAME_OVER,3,10,VILLAGE,All werewolves have been eliminated.,2,28,20,0,6
+804,matched,16,crossroads,16,1,730803,GAME_OVER,10,41,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,145,115,0,18
+805,matched,6,classic,6,1,730804,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+806,matched,3,quick,3,1,730805,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+807,matched,8,twilight,8,1,730806,GAME_OVER,3,9,VILLAGE,All werewolves have been eliminated.,3,26,18,0,6
+808,matched,16,crossroads,16,1,730807,GAME_OVER,12,51,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,193,148,0,22
+809,matched,6,classic,6,1,730808,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+810,matched,3,quick,3,1,730809,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+811,matched,8,twilight,8,1,730810,GAME_OVER,5,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,54,40,0,8
+812,matched,16,crossroads,16,1,730811,GAME_OVER,8,35,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,141,110,0,14
+813,matched,6,classic,6,1,730812,GAME_OVER,3,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,18,10,0,4
+814,matched,3,quick,3,1,730813,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+815,matched,8,twilight,8,1,730814,GAME_OVER,3,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,35,25,0,6
+816,matched,16,crossroads,16,1,730815,GAME_OVER,7,31,VILLAGE,All werewolves have been eliminated.,5,119,95,0,14
+817,matched,6,classic,6,1,730816,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,2,14,8,0,4
+818,matched,3,quick,3,1,730817,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+819,matched,8,twilight,8,1,730818,GAME_OVER,4,13,VILLAGE,All werewolves have been eliminated.,2,39,30,0,8
+820,matched,16,crossroads,16,1,730819,GAME_OVER,9,39,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,163,124,0,16
+821,matched,6,classic,6,1,730820,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,18,13,0,4
+822,matched,3,quick,3,1,730821,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+823,matched,8,twilight,8,1,730822,GAME_OVER,5,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,59,44,0,8
+824,matched,16,crossroads,16,1,730823,GAME_OVER,5,23,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,109,81,0,10
+825,matched,6,classic,6,1,730824,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,4,8,5,0,2
+826,matched,3,quick,3,1,730825,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+827,matched,8,twilight,8,1,730826,GAME_OVER,5,17,VILLAGE,All werewolves have been eliminated.,4,68,52,0,10
+828,matched,16,crossroads,16,1,730827,GAME_OVER,9,37,VILLAGE,All werewolves have been eliminated.,4,127,98,0,18
+829,matched,6,classic,6,1,730828,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,4,8,5,0,2
+830,matched,3,quick,3,1,730829,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+831,matched,8,twilight,8,1,730830,GAME_OVER,3,11,VILLAGE,All werewolves have been eliminated.,3,38,30,0,6
+832,matched,16,crossroads,16,1,730831,GAME_OVER,4,19,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,89,69,0,8
+833,matched,6,classic,6,1,730832,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+834,matched,3,quick,3,1,730833,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+835,matched,8,twilight,8,1,730834,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,5,20,14,0,4
+836,matched,16,crossroads,16,1,730835,GAME_OVER,5,23,VILLAGE,All werewolves have been eliminated.,8,125,106,0,10
+837,matched,6,classic,6,1,730836,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,4,13,10,0,2
+838,matched,3,quick,3,1,730837,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+839,matched,8,twilight,8,1,730838,GAME_OVER,4,13,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,40,31,0,8
+840,matched,16,crossroads,16,1,730839,GAME_OVER,9,43,VILLAGE,All werewolves have been eliminated.,4,181,155,0,18
+841,matched,6,classic,6,1,730840,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,18,13,0,4
+842,matched,3,quick,3,1,730841,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+843,matched,8,twilight,8,1,730842,GAME_OVER,4,13,VILLAGE,All werewolves have been eliminated.,2,40,30,0,8
+844,matched,16,crossroads,16,1,730843,GAME_OVER,13,57,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,221,180,0,24
+845,matched,6,classic,6,1,730844,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,5,15,12,0,2
+846,matched,3,quick,3,1,730845,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+847,matched,8,twilight,8,1,730846,GAME_OVER,4,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,50,38,0,8
+848,matched,16,crossroads,16,1,730847,GAME_OVER,5,24,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,101,77,0,10
+849,matched,6,classic,6,1,730848,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,4,13,10,0,2
+850,matched,3,quick,3,1,730849,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+851,matched,8,twilight,8,1,730850,GAME_OVER,3,10,VILLAGE,All werewolves have been eliminated.,3,32,24,0,6
+852,matched,16,crossroads,16,1,730851,GAME_OVER,5,21,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,99,72,0,10
+853,matched,6,classic,6,1,730852,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,14,8,0,4
+854,matched,3,quick,3,1,730853,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+855,matched,8,twilight,8,1,730854,GAME_OVER,6,16,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,50,30,0,10
+856,matched,16,crossroads,16,1,730855,GAME_OVER,10,47,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,187,155,0,20
+857,matched,6,classic,6,1,730856,GAME_OVER,3,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,17,11,0,4
+858,matched,3,quick,3,1,730857,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+859,matched,8,twilight,8,1,730858,GAME_OVER,5,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,46,32,0,8
+860,matched,16,crossroads,16,1,730859,GAME_OVER,10,46,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,195,162,0,18
+861,matched,6,classic,6,1,730860,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+862,matched,3,quick,3,1,730861,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+863,matched,8,twilight,8,1,730862,GAME_OVER,3,10,VILLAGE,All werewolves have been eliminated.,4,33,24,0,6
+864,matched,16,crossroads,16,1,730863,GAME_OVER,11,48,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,179,137,0,20
+865,matched,6,classic,6,1,730864,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,5,9,6,0,2
+866,matched,3,quick,3,1,730865,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+867,matched,8,twilight,8,1,730866,GAME_OVER,4,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,39,28,0,6
+868,matched,16,crossroads,16,1,730867,GAME_OVER,7,35,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,179,143,0,14
+869,matched,6,classic,6,1,730868,GAME_OVER,3,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,22,14,0,4
+870,matched,3,quick,3,1,730869,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+871,matched,8,twilight,8,1,730870,GAME_OVER,3,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,42,32,0,6
+872,matched,16,crossroads,16,1,730871,GAME_OVER,6,27,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,106,81,0,12
+873,matched,6,classic,6,1,730872,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,14,8,0,4
+874,matched,3,quick,3,1,730873,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+875,matched,8,twilight,8,1,730874,GAME_OVER,4,13,VILLAGE,All werewolves have been eliminated.,2,37,26,0,8
+876,matched,16,crossroads,16,1,730875,GAME_OVER,11,49,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,213,179,0,20
+877,matched,6,classic,6,1,730876,GAME_OVER,2,7,VILLAGE,All werewolves have been eliminated.,2,17,13,0,4
+878,matched,3,quick,3,1,730877,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+879,matched,8,twilight,8,1,730878,GAME_OVER,4,13,VILLAGE,All werewolves have been eliminated.,2,41,30,0,8
+880,matched,16,crossroads,16,1,730879,GAME_OVER,7,31,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,121,89,0,14
+881,matched,6,classic,6,1,730880,GAME_OVER,2,8,VILLAGE,All werewolves have been eliminated.,2,21,16,0,4
+882,matched,3,quick,3,1,730881,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+883,matched,8,twilight,8,1,730882,GAME_OVER,5,16,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,50,34,0,10
+884,matched,16,crossroads,16,1,730883,GAME_OVER,7,30,VILLAGE,All werewolves have been eliminated.,4,126,105,0,12
+885,matched,6,classic,6,1,730884,GAME_OVER,3,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,18,10,0,4
+886,matched,3,quick,3,1,730885,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+887,matched,8,twilight,8,1,730886,GAME_OVER,4,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,28,18,0,6
+888,matched,16,crossroads,16,1,730887,GAME_OVER,11,50,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,203,168,0,22
+889,matched,6,classic,6,1,730888,GAME_OVER,2,7,VILLAGE,All werewolves have been eliminated.,4,23,17,0,4
+890,matched,3,quick,3,1,730889,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+891,matched,8,twilight,8,1,730890,GAME_OVER,4,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,52,38,0,8
+892,matched,16,crossroads,16,1,730891,GAME_OVER,10,47,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,192,157,0,20
+893,matched,6,classic,6,1,730892,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,4,13,10,0,2
+894,matched,3,quick,3,1,730893,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+895,matched,8,twilight,8,1,730894,GAME_OVER,5,18,VILLAGE,All werewolves have been eliminated.,2,66,49,0,10
+896,matched,16,crossroads,16,1,730895,GAME_OVER,10,40,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,138,107,0,18
+897,matched,6,classic,6,1,730896,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,14,8,0,4
+898,matched,3,quick,3,1,730897,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+899,matched,8,twilight,8,1,730898,GAME_OVER,3,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,28,20,0,4
+900,matched,16,crossroads,16,1,730899,GAME_OVER,8,36,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,146,111,0,16
+901,matched,6,classic,6,1,730900,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,12,8,0,4
+902,matched,3,quick,3,1,730901,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+903,matched,8,twilight,8,1,730902,GAME_OVER,3,10,VILLAGE,All werewolves have been eliminated.,5,35,27,0,6
+904,matched,16,crossroads,16,1,730903,GAME_OVER,9,40,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,149,119,0,18
+905,matched,6,classic,6,1,730904,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,2,13,8,0,4
+906,matched,3,quick,3,1,730905,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+907,matched,8,twilight,8,1,730906,GAME_OVER,3,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,35,25,0,6
+908,matched,16,crossroads,16,1,730907,GAME_OVER,8,36,VILLAGE,All werewolves have been eliminated.,4,150,119,0,16
+909,matched,6,classic,6,1,730908,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,14,8,0,4
+910,matched,3,quick,3,1,730909,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+911,matched,8,twilight,8,1,730910,GAME_OVER,4,12,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,49,36,0,6
+912,matched,16,crossroads,16,1,730911,GAME_OVER,9,38,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,155,118,0,16
+913,matched,6,classic,6,1,730912,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,4,8,5,0,2
+914,matched,3,quick,3,1,730913,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+915,matched,8,twilight,8,1,730914,GAME_OVER,5,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,42,29,0,8
+916,matched,16,crossroads,16,1,730915,GAME_OVER,9,43,VILLAGE,All werewolves have been eliminated.,3,199,165,0,18
+917,matched,6,classic,6,1,730916,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,4,17,11,0,4
+918,matched,3,quick,3,1,730917,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+919,matched,8,twilight,8,1,730918,GAME_OVER,7,23,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,79,57,0,12
+920,matched,16,crossroads,16,1,730919,GAME_OVER,8,34,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,153,114,0,16
+921,matched,6,classic,6,1,730920,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+922,matched,3,quick,3,1,730921,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+923,matched,8,twilight,8,1,730922,GAME_OVER,5,17,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,51,40,0,10
+924,matched,16,crossroads,16,1,730923,GAME_OVER,12,52,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,203,162,0,22
+925,matched,6,classic,6,1,730924,GAME_OVER,3,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,22,15,0,6
+926,matched,3,quick,3,1,730925,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+927,matched,8,twilight,8,1,730926,GAME_OVER,4,12,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,47,36,0,6
+928,matched,16,crossroads,16,1,730927,GAME_OVER,5,23,VILLAGE,All werewolves have been eliminated.,8,112,90,0,10
+929,matched,6,classic,6,1,730928,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,4,13,10,0,2
+930,matched,3,quick,3,1,730929,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+931,matched,8,twilight,8,1,730930,GAME_OVER,4,13,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,44,32,0,8
+932,matched,16,crossroads,16,1,730931,GAME_OVER,9,42,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,182,149,0,18
+933,matched,6,classic,6,1,730932,GAME_OVER,3,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,18,11,0,4
+934,matched,3,quick,3,1,730933,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+935,matched,8,twilight,8,1,730934,GAME_OVER,4,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,37,26,0,6
+936,matched,16,crossroads,16,1,730935,GAME_OVER,6,25,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,100,77,0,10
+937,matched,6,classic,6,1,730936,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,2,13,8,0,4
+938,matched,3,quick,3,1,730937,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+939,matched,8,twilight,8,1,730938,GAME_OVER,4,14,VILLAGE,All werewolves have been eliminated.,2,47,36,0,8
+940,matched,16,crossroads,16,1,730939,GAME_OVER,10,43,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,161,135,0,18
+941,matched,6,classic,6,1,730940,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+942,matched,3,quick,3,1,730941,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+943,matched,8,twilight,8,1,730942,GAME_OVER,5,18,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,65,51,0,10
+944,matched,16,crossroads,16,1,730943,GAME_OVER,5,23,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,122,94,0,10
+945,matched,6,classic,6,1,730944,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,4,8,5,0,2
+946,matched,3,quick,3,1,730945,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+947,matched,8,twilight,8,1,730946,GAME_OVER,4,12,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,35,23,0,8
+948,matched,16,crossroads,16,1,730947,GAME_OVER,12,54,VILLAGE,All werewolves have been eliminated.,2,227,185,0,24
+949,matched,6,classic,6,1,730948,GAME_OVER,3,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,15,9,0,4
+950,matched,3,quick,3,1,730949,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+951,matched,8,twilight,8,1,730950,GAME_OVER,5,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,48,34,0,8
+952,matched,16,crossroads,16,1,730951,GAME_OVER,10,45,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,176,146,0,20
+953,matched,6,classic,6,1,730952,GAME_OVER,1,3,VILLAGE,All werewolves have been eliminated.,4,8,5,0,2
+954,matched,3,quick,3,1,730953,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+955,matched,8,twilight,8,1,730954,GAME_OVER,4,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,44,33,0,8
+956,matched,16,crossroads,16,1,730955,GAME_OVER,8,37,VILLAGE,All werewolves have been eliminated.,5,159,131,0,16
+957,matched,6,classic,6,1,730956,GAME_OVER,2,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,17,13,0,4
+958,matched,3,quick,3,1,730957,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+959,matched,8,twilight,8,1,730958,GAME_OVER,5,14,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,48,31,0,8
+960,matched,16,crossroads,16,1,730959,GAME_OVER,9,39,VILLAGE,All werewolves have been eliminated.,2,149,124,0,18
+961,matched,6,classic,6,1,730960,GAME_OVER,3,8,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,23,14,0,4
+962,matched,3,quick,3,1,730961,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+963,matched,8,twilight,8,1,730962,GAME_OVER,4,11,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,32,24,0,6
+964,matched,16,crossroads,16,1,730963,GAME_OVER,7,34,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,171,137,0,14
+965,matched,6,classic,6,1,730964,GAME_OVER,3,7,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,16,9,0,4
+966,matched,3,quick,3,1,730965,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+967,matched,8,twilight,8,1,730966,GAME_OVER,4,13,VILLAGE,All werewolves have been eliminated.,3,40,29,0,8
+968,matched,16,crossroads,16,1,730967,GAME_OVER,9,42,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,165,138,0,18
+969,matched,6,classic,6,1,730968,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,14,8,0,4
+970,matched,3,quick,3,1,730969,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+971,matched,8,twilight,8,1,730970,GAME_OVER,5,17,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,57,42,0,10
+972,matched,16,crossroads,16,1,730971,GAME_OVER,5,20,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,8,87,59,0,8
+973,matched,6,classic,6,1,730972,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+974,matched,3,quick,3,1,730973,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+975,matched,8,twilight,8,1,730974,GAME_OVER,4,14,VILLAGE,All werewolves have been eliminated.,3,51,40,0,8
+976,matched,16,crossroads,16,1,730975,GAME_OVER,9,37,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,131,108,0,16
+977,matched,6,classic,6,1,730976,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+978,matched,3,quick,3,1,730977,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+979,matched,8,twilight,8,1,730978,GAME_OVER,4,14,VILLAGE,All werewolves have been eliminated.,3,48,37,0,8
+980,matched,16,crossroads,16,1,730979,GAME_OVER,9,39,VILLAGE,All werewolves have been eliminated.,3,149,120,0,18
+981,matched,6,classic,6,1,730980,GAME_OVER,1,4,VILLAGE,All werewolves have been eliminated.,4,13,10,0,2
+982,matched,3,quick,3,1,730981,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+983,matched,8,twilight,8,1,730982,GAME_OVER,4,13,VILLAGE,All werewolves have been eliminated.,2,36,26,0,8
+984,matched,16,crossroads,16,1,730983,GAME_OVER,7,30,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,124,94,0,12
+985,matched,6,classic,6,1,730984,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,13,8,0,4
+986,matched,3,quick,3,1,730985,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+987,matched,8,twilight,8,1,730986,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,6,21,15,0,4
+988,matched,16,crossroads,16,1,730987,GAME_OVER,9,39,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,155,118,0,18
+989,matched,6,classic,6,1,730988,GAME_OVER,2,6,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,12,8,0,4
+990,matched,3,quick,3,1,730989,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,3,0,2
+991,matched,8,twilight,8,1,730990,GAME_OVER,5,15,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,54,39,0,8
+992,matched,16,crossroads,16,1,730991,GAME_OVER,9,37,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,6,165,125,0,16
+993,matched,6,classic,6,1,730992,GAME_OVER,2,7,VILLAGE,All werewolves have been eliminated.,3,19,14,0,4
+994,matched,3,quick,3,1,730993,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,3,0,2
+995,matched,8,twilight,8,1,730994,GAME_OVER,4,12,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,42,32,0,6
+996,matched,16,crossroads,16,1,730995,GAME_OVER,9,39,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,4,171,135,0,16
+997,matched,6,classic,6,1,730996,GAME_OVER,2,6,VILLAGE,All werewolves have been eliminated.,2,13,8,0,4
+998,matched,3,quick,3,1,730997,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+999,matched,8,twilight,8,1,730998,GAME_OVER,4,10,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,25,16,0,6
+1000,matched,16,crossroads,16,1,730999,GAME_OVER,9,41,WEREWOLF,Loyal werewolves equal or outnumber the remaining opponents.,2,159,132,0,18

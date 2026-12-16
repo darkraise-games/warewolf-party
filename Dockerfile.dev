@@ -1,0 +1,14 @@
+FROM node:22-bookworm
+WORKDIR /workspace
+ENV HUSKY=0 PRISMA_SKIP_POSTINSTALL_GENERATE=true
+RUN npm install -g pnpm@10.28.2
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+COPY packages/shared/package.json packages/shared/
+COPY apps/api/package.json apps/api/
+RUN pnpm --filter @warewolf-party/api... install --frozen-lockfile --ignore-scripts \
+ && npm_config_build_from_source=true pnpm --filter @warewolf-party/api rebuild bcrypt @prisma/engines
+COPY tsconfig.base.json ./
+COPY packages/shared/ packages/shared/
+COPY apps/api/ apps/api/
+RUN pnpm --filter @warewolf-party/shared build \
+ && pnpm --filter @warewolf-party/api exec prisma generate

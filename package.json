@@ -1,0 +1,61 @@
+{
+  "name": "warewolf-party",
+  "private": true,
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "build": "turbo build",
+    "game:engine": "pnpm --filter @warewolf-party/shared build && pnpm --filter @warewolf-party/game-engine build",
+    "game": "pnpm game:engine && node apps/village/play.mjs",
+    "game:check": "pnpm game:engine && pnpm --filter @warewolf-party/village test && node apps/village/play.mjs --smoke",
+    "game:export": "pnpm game:engine && node apps/village/pack.mjs",
+    "game:host": "pnpm --filter @warewolf-party/village start",
+    "game:package": "python apps/village/archive.py",
+    "dev": "pnpm game",
+    "lint": "turbo lint",
+    "type-check": "turbo type-check",
+    "test": "turbo test",
+    "format": "prettier --write \"apps/api/src/**/*.ts\" \"packages/*/src/**/*.ts\" \"apps/village/*.mjs\"",
+    "format:check": "prettier --check \"apps/api/src/**/*.ts\" \"packages/*/src/**/*.ts\" \"apps/village/*.mjs\"",
+    "clean": "turbo clean",
+    "db:migrate": "pnpm --filter @warewolf-party/api exec prisma migrate dev",
+    "db:studio": "pnpm --filter @warewolf-party/api exec prisma studio",
+    "prepare": "husky",
+    "test:tools": "node --test scripts/*.test.cjs",
+    "game:verify": "pnpm test:tools && pnpm game:check"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.3.3",
+    "prettier": "^3.2.0",
+    "eslint": "^9.0.0",
+    "husky": "^9.0.0",
+    "lint-staged": "^15.2.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.0"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,yml,yaml}": [
+      "prettier --write"
+    ]
+  },
+  "engines": {
+    "node": ">=22.18.0",
+    "pnpm": ">=9.0.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "bcrypt",
+      "prisma",
+      "@prisma/client",
+      "@prisma/engines",
+      "esbuild",
+      "@nestjs/core"
+    ]
+  }
+}

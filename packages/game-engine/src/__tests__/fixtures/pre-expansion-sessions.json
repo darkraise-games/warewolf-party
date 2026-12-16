@@ -1,0 +1,2454 @@
+{
+  "classic": {
+    "version": 1,
+    "game": {
+      "id": "old-classic",
+      "code": "ABCDEF",
+      "hostId": "p0",
+      "status": "IN_PROGRESS",
+      "phase": "DAY_DISCUSSION",
+      "round": 1,
+      "config": {
+        "edition": "NORMAL",
+        "mode": "CLASSIC",
+        "minPlayers": 6,
+        "maxPlayers": 12,
+        "roles": [
+          {
+            "role": "VILLAGER",
+            "count": 3
+          },
+          {
+            "role": "WEREWOLF",
+            "count": 1
+          },
+          {
+            "role": "SEER",
+            "count": 1
+          },
+          {
+            "role": "DOCTOR",
+            "count": 1
+          }
+        ],
+        "tieBreakRule": "REVOTE",
+        "revealRoleOnDeath": false,
+        "allowSelfHeal": true,
+        "allowBots": true,
+        "practice": false,
+        "deckPreset": "classic"
+      },
+      "settings": {
+        "nightDuration": 1,
+        "night0Duration": 60,
+        "dayDiscussionDuration": 10,
+        "dayVotingDuration": 1,
+        "gracePeriod": 60
+      },
+      "players": [
+        {
+          "id": "p0",
+          "userId": "p0",
+          "username": "Host",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-classic",
+          "role": "WEREWOLF",
+          "team": "WEREWOLF",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 0,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p1",
+          "userId": "p1",
+          "username": "Player 1",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-classic",
+          "role": "SEER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 1,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p2",
+          "userId": "p2",
+          "username": "Player 2",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-classic",
+          "role": "DOCTOR",
+          "team": "VILLAGE",
+          "isAlive": false,
+          "isConnected": true,
+          "isReady": true,
+          "position": 2,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p3",
+          "userId": "p3",
+          "username": "Player 3",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-classic",
+          "role": "VILLAGER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 3,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p4",
+          "userId": "p4",
+          "username": "Player 4",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-classic",
+          "role": "VILLAGER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 4,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p5",
+          "userId": "p5",
+          "username": "Player 5",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-classic",
+          "role": "VILLAGER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 5,
+          "statusEffects": [],
+          "isBot": false
+        }
+      ],
+      "createdAt": "1970-01-01T00:00:00.000Z",
+      "updatedAt": "1970-01-01T00:00:01.000Z"
+    },
+    "revision": 16,
+    "phaseRevision": 2,
+    "voteRound": 0,
+    "deadlineAt": 11000,
+    "phaseStartedAt": 1000,
+    "lastNow": 1000,
+    "actions": [],
+    "votes": [],
+    "revoteCandidates": [],
+    "lastVote": null,
+    "protectionHistory": [
+      {
+        "playerId": "p2",
+        "round": 1,
+        "targetId": null
+      }
+    ],
+    "privateResults": [
+      {
+        "playerId": "p0",
+        "results": [
+          {
+            "type": "attack",
+            "round": 1,
+            "targetId": "p2",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "playerId": "p1",
+        "results": [
+          {
+            "type": "investigation",
+            "round": 1,
+            "targetId": "p0",
+            "team": "WEREWOLF"
+          }
+        ]
+      },
+      {
+        "playerId": "p2",
+        "results": [
+          {
+            "type": "protection",
+            "round": 1,
+            "targetId": null,
+            "saved": false
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      {
+        "type": "night-result",
+        "message": "Player 2 died during the night.",
+        "data": {
+          "deadPlayerIds": [
+            "p2"
+          ],
+          "round": 1
+        }
+      }
+    ],
+    "winResult": null,
+    "receipts": [
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-0",
+          "matchId": "old-classic",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-0",
+          "duplicate": false,
+          "revision": 7,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-1",
+          "matchId": "old-classic",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-1",
+          "duplicate": false,
+          "revision": 8,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p2",
+        "command": {
+          "commandId": "fixture-2",
+          "matchId": "old-classic",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-2",
+          "duplicate": false,
+          "revision": 9,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p3",
+        "command": {
+          "commandId": "fixture-3",
+          "matchId": "old-classic",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-3",
+          "duplicate": false,
+          "revision": 10,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p4",
+        "command": {
+          "commandId": "fixture-4",
+          "matchId": "old-classic",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-4",
+          "duplicate": false,
+          "revision": 11,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p5",
+        "command": {
+          "commandId": "fixture-5",
+          "matchId": "old-classic",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-5",
+          "duplicate": false,
+          "revision": 12,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-6",
+          "matchId": "old-classic",
+          "phaseRevision": 0,
+          "type": "start"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-6",
+          "duplicate": false,
+          "revision": 13,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-7",
+          "matchId": "old-classic",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "SEER_INVESTIGATE",
+          "targetId": "p0"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-7",
+          "duplicate": false,
+          "revision": 14,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-8",
+          "matchId": "old-classic",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "WEREWOLF_KILL",
+          "targetId": "p2"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-8",
+          "duplicate": false,
+          "revision": 15,
+          "phaseRevision": 1
+        }
+      }
+    ],
+    "pendingHunterShot": null,
+    "witchPotions": null,
+    "pendingWitchNight": null,
+    "cupidSelection": null,
+    "lovers": null
+  },
+  "hunter": {
+    "version": 1,
+    "game": {
+      "id": "old-hunter",
+      "code": "ABCDEF",
+      "hostId": "p0",
+      "status": "IN_PROGRESS",
+      "phase": "HUNTER_SHOT",
+      "round": 1,
+      "config": {
+        "edition": "NORMAL",
+        "mode": "CLASSIC",
+        "minPlayers": 6,
+        "maxPlayers": 12,
+        "roles": [
+          {
+            "role": "VILLAGER",
+            "count": 2
+          },
+          {
+            "role": "WEREWOLF",
+            "count": 1
+          },
+          {
+            "role": "SEER",
+            "count": 1
+          },
+          {
+            "role": "DOCTOR",
+            "count": 1
+          },
+          {
+            "role": "HUNTER",
+            "count": 1
+          }
+        ],
+        "tieBreakRule": "REVOTE",
+        "revealRoleOnDeath": false,
+        "allowSelfHeal": true,
+        "allowBots": true,
+        "practice": false,
+        "deckPreset": "hunter"
+      },
+      "settings": {
+        "nightDuration": 1,
+        "night0Duration": 60,
+        "dayDiscussionDuration": 10,
+        "dayVotingDuration": 1,
+        "gracePeriod": 60
+      },
+      "players": [
+        {
+          "id": "p0",
+          "userId": "p0",
+          "username": "Host",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-hunter",
+          "role": "WEREWOLF",
+          "team": "WEREWOLF",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 0,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p1",
+          "userId": "p1",
+          "username": "Player 1",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-hunter",
+          "role": "SEER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 1,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p2",
+          "userId": "p2",
+          "username": "Player 2",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-hunter",
+          "role": "DOCTOR",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 2,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p3",
+          "userId": "p3",
+          "username": "Player 3",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-hunter",
+          "role": "HUNTER",
+          "team": "VILLAGE",
+          "isAlive": false,
+          "isConnected": true,
+          "isReady": true,
+          "position": 3,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p4",
+          "userId": "p4",
+          "username": "Player 4",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-hunter",
+          "role": "VILLAGER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 4,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p5",
+          "userId": "p5",
+          "username": "Player 5",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-hunter",
+          "role": "VILLAGER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 5,
+          "statusEffects": [],
+          "isBot": false
+        }
+      ],
+      "createdAt": "1970-01-01T00:00:00.000Z",
+      "updatedAt": "1970-01-01T00:00:01.000Z"
+    },
+    "revision": 16,
+    "phaseRevision": 2,
+    "voteRound": 0,
+    "deadlineAt": 31000,
+    "phaseStartedAt": 1000,
+    "lastNow": 1000,
+    "actions": [],
+    "votes": [],
+    "revoteCandidates": [],
+    "lastVote": null,
+    "protectionHistory": [
+      {
+        "playerId": "p2",
+        "round": 1,
+        "targetId": null
+      }
+    ],
+    "privateResults": [
+      {
+        "playerId": "p0",
+        "results": [
+          {
+            "type": "attack",
+            "round": 1,
+            "targetId": "p3",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "playerId": "p1",
+        "results": [
+          {
+            "type": "investigation",
+            "round": 1,
+            "targetId": "p0",
+            "team": "WEREWOLF"
+          }
+        ]
+      },
+      {
+        "playerId": "p2",
+        "results": [
+          {
+            "type": "protection",
+            "round": 1,
+            "targetId": null,
+            "saved": false
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      {
+        "type": "night-result",
+        "message": "Player 3 died during the night.",
+        "data": {
+          "deadPlayerIds": [
+            "p3"
+          ],
+          "round": 1
+        }
+      }
+    ],
+    "winResult": null,
+    "receipts": [
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-9",
+          "matchId": "old-hunter",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-9",
+          "duplicate": false,
+          "revision": 7,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-10",
+          "matchId": "old-hunter",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-10",
+          "duplicate": false,
+          "revision": 8,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p2",
+        "command": {
+          "commandId": "fixture-11",
+          "matchId": "old-hunter",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-11",
+          "duplicate": false,
+          "revision": 9,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p3",
+        "command": {
+          "commandId": "fixture-12",
+          "matchId": "old-hunter",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-12",
+          "duplicate": false,
+          "revision": 10,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p4",
+        "command": {
+          "commandId": "fixture-13",
+          "matchId": "old-hunter",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-13",
+          "duplicate": false,
+          "revision": 11,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p5",
+        "command": {
+          "commandId": "fixture-14",
+          "matchId": "old-hunter",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-14",
+          "duplicate": false,
+          "revision": 12,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-15",
+          "matchId": "old-hunter",
+          "phaseRevision": 0,
+          "type": "start"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-15",
+          "duplicate": false,
+          "revision": 13,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-16",
+          "matchId": "old-hunter",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "SEER_INVESTIGATE",
+          "targetId": "p0"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-16",
+          "duplicate": false,
+          "revision": 14,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-17",
+          "matchId": "old-hunter",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "WEREWOLF_KILL",
+          "targetId": "p3"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-17",
+          "duplicate": false,
+          "revision": 15,
+          "phaseRevision": 1
+        }
+      }
+    ],
+    "pendingHunterShot": {
+      "playerId": "p3",
+      "after": "night"
+    },
+    "witchPotions": null,
+    "pendingWitchNight": null,
+    "cupidSelection": null,
+    "lovers": null
+  },
+  "witch": {
+    "version": 1,
+    "game": {
+      "id": "old-witch",
+      "code": "ABCDEF",
+      "hostId": "p0",
+      "status": "IN_PROGRESS",
+      "phase": "DAY_DISCUSSION",
+      "round": 1,
+      "config": {
+        "edition": "NORMAL",
+        "mode": "CLASSIC",
+        "minPlayers": 6,
+        "maxPlayers": 12,
+        "roles": [
+          {
+            "role": "VILLAGER",
+            "count": 2
+          },
+          {
+            "role": "WEREWOLF",
+            "count": 1
+          },
+          {
+            "role": "SEER",
+            "count": 1
+          },
+          {
+            "role": "HUNTER",
+            "count": 1
+          },
+          {
+            "role": "WITCH",
+            "count": 1
+          }
+        ],
+        "tieBreakRule": "REVOTE",
+        "revealRoleOnDeath": false,
+        "allowSelfHeal": true,
+        "allowBots": true,
+        "practice": false,
+        "deckPreset": "witch"
+      },
+      "settings": {
+        "nightDuration": 1,
+        "night0Duration": 60,
+        "dayDiscussionDuration": 10,
+        "dayVotingDuration": 1,
+        "gracePeriod": 60
+      },
+      "players": [
+        {
+          "id": "p0",
+          "userId": "p0",
+          "username": "Host",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-witch",
+          "role": "WEREWOLF",
+          "team": "WEREWOLF",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 0,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p1",
+          "userId": "p1",
+          "username": "Player 1",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-witch",
+          "role": "SEER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 1,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p2",
+          "userId": "p2",
+          "username": "Player 2",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-witch",
+          "role": "WITCH",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 2,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p3",
+          "userId": "p3",
+          "username": "Player 3",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-witch",
+          "role": "HUNTER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 3,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p4",
+          "userId": "p4",
+          "username": "Player 4",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-witch",
+          "role": "VILLAGER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 4,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p5",
+          "userId": "p5",
+          "username": "Player 5",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-witch",
+          "role": "VILLAGER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 5,
+          "statusEffects": [],
+          "isBot": false
+        }
+      ],
+      "createdAt": "1970-01-01T00:00:00.000Z",
+      "updatedAt": "1970-01-01T00:00:31.000Z"
+    },
+    "revision": 18,
+    "phaseRevision": 3,
+    "voteRound": 0,
+    "deadlineAt": 41000,
+    "phaseStartedAt": 31000,
+    "lastNow": 31000,
+    "actions": [],
+    "votes": [],
+    "revoteCandidates": [],
+    "lastVote": null,
+    "protectionHistory": [],
+    "privateResults": [
+      {
+        "playerId": "p0",
+        "results": [
+          {
+            "type": "attack",
+            "round": 1,
+            "targetId": "p3",
+            "killed": false
+          }
+        ]
+      },
+      {
+        "playerId": "p1",
+        "results": [
+          {
+            "type": "investigation",
+            "round": 1,
+            "targetId": "p0",
+            "team": "WEREWOLF"
+          }
+        ]
+      },
+      {
+        "playerId": "p2",
+        "results": [
+          {
+            "type": "potion",
+            "round": 1,
+            "potion": "heal",
+            "targetId": "p3",
+            "saved": true
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      {
+        "type": "night-result",
+        "message": "Everyone survived the night.",
+        "data": {
+          "deadPlayerIds": [],
+          "round": 1
+        }
+      }
+    ],
+    "winResult": null,
+    "receipts": [
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-18",
+          "matchId": "old-witch",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-18",
+          "duplicate": false,
+          "revision": 7,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-19",
+          "matchId": "old-witch",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-19",
+          "duplicate": false,
+          "revision": 8,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p2",
+        "command": {
+          "commandId": "fixture-20",
+          "matchId": "old-witch",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-20",
+          "duplicate": false,
+          "revision": 9,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p3",
+        "command": {
+          "commandId": "fixture-21",
+          "matchId": "old-witch",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-21",
+          "duplicate": false,
+          "revision": 10,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p4",
+        "command": {
+          "commandId": "fixture-22",
+          "matchId": "old-witch",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-22",
+          "duplicate": false,
+          "revision": 11,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p5",
+        "command": {
+          "commandId": "fixture-23",
+          "matchId": "old-witch",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-23",
+          "duplicate": false,
+          "revision": 12,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-24",
+          "matchId": "old-witch",
+          "phaseRevision": 0,
+          "type": "start"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-24",
+          "duplicate": false,
+          "revision": 13,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-25",
+          "matchId": "old-witch",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "SEER_INVESTIGATE",
+          "targetId": "p0"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-25",
+          "duplicate": false,
+          "revision": 14,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-26",
+          "matchId": "old-witch",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "WEREWOLF_KILL",
+          "targetId": "p3"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-26",
+          "duplicate": false,
+          "revision": 15,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p2",
+        "command": {
+          "commandId": "fixture-27",
+          "matchId": "old-witch",
+          "phaseRevision": 2,
+          "type": "witch-action",
+          "potion": "heal"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-27",
+          "duplicate": false,
+          "revision": 17,
+          "phaseRevision": 2
+        }
+      }
+    ],
+    "pendingHunterShot": null,
+    "witchPotions": {
+      "playerId": "p2",
+      "healAvailable": false,
+      "poisonAvailable": true
+    },
+    "pendingWitchNight": null,
+    "cupidSelection": null,
+    "lovers": null
+  },
+  "cupid": {
+    "version": 1,
+    "game": {
+      "id": "old-cupid",
+      "code": "ABCDEF",
+      "hostId": "p0",
+      "status": "IN_PROGRESS",
+      "phase": "HUNTER_SHOT",
+      "round": 1,
+      "config": {
+        "edition": "NORMAL",
+        "mode": "CLASSIC",
+        "minPlayers": 6,
+        "maxPlayers": 12,
+        "roles": [
+          {
+            "role": "VILLAGER",
+            "count": 1
+          },
+          {
+            "role": "WEREWOLF",
+            "count": 1
+          },
+          {
+            "role": "SEER",
+            "count": 1
+          },
+          {
+            "role": "HUNTER",
+            "count": 1
+          },
+          {
+            "role": "WITCH",
+            "count": 1
+          },
+          {
+            "role": "CUPID",
+            "count": 1
+          }
+        ],
+        "tieBreakRule": "REVOTE",
+        "revealRoleOnDeath": false,
+        "allowSelfHeal": true,
+        "allowBots": true,
+        "practice": false,
+        "deckPreset": "cupid"
+      },
+      "settings": {
+        "nightDuration": 1,
+        "night0Duration": 60,
+        "dayDiscussionDuration": 10,
+        "dayVotingDuration": 1,
+        "gracePeriod": 60
+      },
+      "players": [
+        {
+          "id": "p0",
+          "userId": "p0",
+          "username": "Host",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-cupid",
+          "role": "WEREWOLF",
+          "team": "WEREWOLF",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 0,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p1",
+          "userId": "p1",
+          "username": "Player 1",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-cupid",
+          "role": "SEER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 1,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p2",
+          "userId": "p2",
+          "username": "Player 2",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-cupid",
+          "role": "WITCH",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 2,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p3",
+          "userId": "p3",
+          "username": "Player 3",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-cupid",
+          "role": "HUNTER",
+          "team": "VILLAGE",
+          "isAlive": false,
+          "isConnected": true,
+          "isReady": true,
+          "position": 3,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p4",
+          "userId": "p4",
+          "username": "Player 4",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-cupid",
+          "role": "CUPID",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 4,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p5",
+          "userId": "p5",
+          "username": "Player 5",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-cupid",
+          "role": "VILLAGER",
+          "team": "VILLAGE",
+          "isAlive": false,
+          "isConnected": true,
+          "isReady": true,
+          "position": 5,
+          "statusEffects": [],
+          "isBot": false
+        }
+      ],
+      "createdAt": "1970-01-01T00:00:00.000Z",
+      "updatedAt": "1970-01-01T00:01:01.000Z"
+    },
+    "revision": 20,
+    "phaseRevision": 4,
+    "voteRound": 0,
+    "deadlineAt": 91000,
+    "phaseStartedAt": 61000,
+    "lastNow": 61000,
+    "actions": [],
+    "votes": [],
+    "revoteCandidates": [],
+    "lastVote": null,
+    "protectionHistory": [],
+    "privateResults": [
+      {
+        "playerId": "p0",
+        "results": [
+          {
+            "type": "attack",
+            "round": 1,
+            "targetId": "p3",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "playerId": "p1",
+        "results": [
+          {
+            "type": "investigation",
+            "round": 1,
+            "targetId": "p0",
+            "team": "WEREWOLF"
+          }
+        ]
+      },
+      {
+        "playerId": "p2",
+        "results": [
+          {
+            "type": "potion",
+            "round": 1,
+            "potion": "skip",
+            "targetId": null,
+            "saved": false
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      {
+        "type": "night-result",
+        "message": "Player 3 and Player 5 died during the night.",
+        "data": {
+          "deadPlayerIds": [
+            "p3",
+            "p5"
+          ],
+          "round": 1
+        }
+      }
+    ],
+    "winResult": null,
+    "receipts": [
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-28",
+          "matchId": "old-cupid",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-28",
+          "duplicate": false,
+          "revision": 7,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-29",
+          "matchId": "old-cupid",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-29",
+          "duplicate": false,
+          "revision": 8,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p2",
+        "command": {
+          "commandId": "fixture-30",
+          "matchId": "old-cupid",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-30",
+          "duplicate": false,
+          "revision": 9,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p3",
+        "command": {
+          "commandId": "fixture-31",
+          "matchId": "old-cupid",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-31",
+          "duplicate": false,
+          "revision": 10,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p4",
+        "command": {
+          "commandId": "fixture-32",
+          "matchId": "old-cupid",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-32",
+          "duplicate": false,
+          "revision": 11,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p5",
+        "command": {
+          "commandId": "fixture-33",
+          "matchId": "old-cupid",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-33",
+          "duplicate": false,
+          "revision": 12,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-34",
+          "matchId": "old-cupid",
+          "phaseRevision": 0,
+          "type": "start"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-34",
+          "duplicate": false,
+          "revision": 13,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p4",
+        "command": {
+          "commandId": "fixture-35",
+          "matchId": "old-cupid",
+          "phaseRevision": 1,
+          "type": "cupid-link",
+          "targetIds": [
+            "p3",
+            "p5"
+          ]
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-35",
+          "duplicate": false,
+          "revision": 14,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-36",
+          "matchId": "old-cupid",
+          "phaseRevision": 2,
+          "type": "night-action",
+          "actionType": "SEER_INVESTIGATE",
+          "targetId": "p0"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-36",
+          "duplicate": false,
+          "revision": 16,
+          "phaseRevision": 2
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-37",
+          "matchId": "old-cupid",
+          "phaseRevision": 2,
+          "type": "night-action",
+          "actionType": "WEREWOLF_KILL",
+          "targetId": "p3"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-37",
+          "duplicate": false,
+          "revision": 17,
+          "phaseRevision": 2
+        }
+      },
+      {
+        "playerId": "p2",
+        "command": {
+          "commandId": "fixture-38",
+          "matchId": "old-cupid",
+          "phaseRevision": 3,
+          "type": "witch-action",
+          "potion": "skip"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-38",
+          "duplicate": false,
+          "revision": 19,
+          "phaseRevision": 3
+        }
+      }
+    ],
+    "pendingHunterShot": {
+      "playerId": "p3",
+      "after": "night"
+    },
+    "witchPotions": {
+      "playerId": "p2",
+      "healAvailable": true,
+      "poisonAvailable": true
+    },
+    "pendingWitchNight": null,
+    "cupidSelection": {
+      "playerId": "p4",
+      "decision": {
+        "targetIds": [
+          "p3",
+          "p5"
+        ]
+      },
+      "resolved": true
+    },
+    "lovers": {
+      "playerIds": [
+        "p3",
+        "p5"
+      ],
+      "objective": "team"
+    }
+  },
+  "tanner": {
+    "version": 1,
+    "game": {
+      "id": "old-tanner",
+      "code": "ABCDEF",
+      "hostId": "p0",
+      "status": "IN_PROGRESS",
+      "phase": "HUNTER_SHOT",
+      "round": 1,
+      "config": {
+        "edition": "NORMAL",
+        "mode": "CLASSIC",
+        "minPlayers": 6,
+        "maxPlayers": 12,
+        "roles": [
+          {
+            "role": "VILLAGER",
+            "count": 1
+          },
+          {
+            "role": "WEREWOLF",
+            "count": 1
+          },
+          {
+            "role": "SEER",
+            "count": 1
+          },
+          {
+            "role": "HUNTER",
+            "count": 1
+          },
+          {
+            "role": "WITCH",
+            "count": 1
+          },
+          {
+            "role": "TANNER",
+            "count": 1
+          }
+        ],
+        "tieBreakRule": "REVOTE",
+        "revealRoleOnDeath": false,
+        "allowSelfHeal": true,
+        "allowBots": true,
+        "practice": false,
+        "deckPreset": "tanner"
+      },
+      "settings": {
+        "nightDuration": 1,
+        "night0Duration": 60,
+        "dayDiscussionDuration": 10,
+        "dayVotingDuration": 1,
+        "gracePeriod": 60
+      },
+      "players": [
+        {
+          "id": "p0",
+          "userId": "p0",
+          "username": "Host",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-tanner",
+          "role": "WEREWOLF",
+          "team": "WEREWOLF",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 0,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p1",
+          "userId": "p1",
+          "username": "Player 1",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-tanner",
+          "role": "SEER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 1,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p2",
+          "userId": "p2",
+          "username": "Player 2",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-tanner",
+          "role": "WITCH",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 2,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p3",
+          "userId": "p3",
+          "username": "Player 3",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-tanner",
+          "role": "HUNTER",
+          "team": "VILLAGE",
+          "isAlive": false,
+          "isConnected": true,
+          "isReady": true,
+          "position": 3,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p4",
+          "userId": "p4",
+          "username": "Player 4",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-tanner",
+          "role": "TANNER",
+          "team": "TANNER",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 4,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p5",
+          "userId": "p5",
+          "username": "Player 5",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-tanner",
+          "role": "VILLAGER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 5,
+          "statusEffects": [],
+          "isBot": false
+        }
+      ],
+      "createdAt": "1970-01-01T00:00:00.000Z",
+      "updatedAt": "1970-01-01T00:00:31.000Z"
+    },
+    "revision": 18,
+    "phaseRevision": 3,
+    "voteRound": 0,
+    "deadlineAt": 61000,
+    "phaseStartedAt": 31000,
+    "lastNow": 31000,
+    "actions": [],
+    "votes": [],
+    "revoteCandidates": [],
+    "lastVote": null,
+    "protectionHistory": [],
+    "privateResults": [
+      {
+        "playerId": "p0",
+        "results": [
+          {
+            "type": "attack",
+            "round": 1,
+            "targetId": "p3",
+            "killed": true
+          }
+        ]
+      },
+      {
+        "playerId": "p1",
+        "results": [
+          {
+            "type": "investigation",
+            "round": 1,
+            "targetId": "p0",
+            "team": "WEREWOLF"
+          }
+        ]
+      },
+      {
+        "playerId": "p2",
+        "results": [
+          {
+            "type": "potion",
+            "round": 1,
+            "potion": "skip",
+            "targetId": null,
+            "saved": false
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      {
+        "type": "night-result",
+        "message": "Player 3 died during the night.",
+        "data": {
+          "deadPlayerIds": [
+            "p3"
+          ],
+          "round": 1
+        }
+      }
+    ],
+    "winResult": null,
+    "receipts": [
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-39",
+          "matchId": "old-tanner",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-39",
+          "duplicate": false,
+          "revision": 7,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-40",
+          "matchId": "old-tanner",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-40",
+          "duplicate": false,
+          "revision": 8,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p2",
+        "command": {
+          "commandId": "fixture-41",
+          "matchId": "old-tanner",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-41",
+          "duplicate": false,
+          "revision": 9,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p3",
+        "command": {
+          "commandId": "fixture-42",
+          "matchId": "old-tanner",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-42",
+          "duplicate": false,
+          "revision": 10,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p4",
+        "command": {
+          "commandId": "fixture-43",
+          "matchId": "old-tanner",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-43",
+          "duplicate": false,
+          "revision": 11,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p5",
+        "command": {
+          "commandId": "fixture-44",
+          "matchId": "old-tanner",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-44",
+          "duplicate": false,
+          "revision": 12,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-45",
+          "matchId": "old-tanner",
+          "phaseRevision": 0,
+          "type": "start"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-45",
+          "duplicate": false,
+          "revision": 13,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-46",
+          "matchId": "old-tanner",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "SEER_INVESTIGATE",
+          "targetId": "p0"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-46",
+          "duplicate": false,
+          "revision": 14,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-47",
+          "matchId": "old-tanner",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "WEREWOLF_KILL",
+          "targetId": "p3"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-47",
+          "duplicate": false,
+          "revision": 15,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p2",
+        "command": {
+          "commandId": "fixture-48",
+          "matchId": "old-tanner",
+          "phaseRevision": 2,
+          "type": "witch-action",
+          "potion": "skip"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-48",
+          "duplicate": false,
+          "revision": 17,
+          "phaseRevision": 2
+        }
+      }
+    ],
+    "pendingHunterShot": {
+      "playerId": "p3",
+      "after": "night"
+    },
+    "witchPotions": {
+      "playerId": "p2",
+      "healAvailable": true,
+      "poisonAvailable": true
+    },
+    "pendingWitchNight": null,
+    "cupidSelection": null,
+    "lovers": null
+  },
+  "guard": {
+    "version": 1,
+    "game": {
+      "id": "old-guard",
+      "code": "ABCDEF",
+      "hostId": "p0",
+      "status": "IN_PROGRESS",
+      "phase": "DAY_DISCUSSION",
+      "round": 1,
+      "config": {
+        "edition": "NORMAL",
+        "mode": "CLASSIC",
+        "minPlayers": 6,
+        "maxPlayers": 12,
+        "roles": [
+          {
+            "role": "VILLAGER",
+            "count": 1
+          },
+          {
+            "role": "WEREWOLF",
+            "count": 1
+          },
+          {
+            "role": "SEER",
+            "count": 1
+          },
+          {
+            "role": "HUNTER",
+            "count": 1
+          },
+          {
+            "role": "WITCH",
+            "count": 1
+          },
+          {
+            "role": "GUARD",
+            "count": 1
+          }
+        ],
+        "tieBreakRule": "REVOTE",
+        "revealRoleOnDeath": false,
+        "allowSelfHeal": true,
+        "allowBots": true,
+        "practice": false,
+        "deckPreset": "guard"
+      },
+      "settings": {
+        "nightDuration": 1,
+        "night0Duration": 60,
+        "dayDiscussionDuration": 10,
+        "dayVotingDuration": 1,
+        "gracePeriod": 60
+      },
+      "players": [
+        {
+          "id": "p0",
+          "userId": "p0",
+          "username": "Host",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-guard",
+          "role": "WEREWOLF",
+          "team": "WEREWOLF",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 0,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p1",
+          "userId": "p1",
+          "username": "Player 1",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-guard",
+          "role": "SEER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 1,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p2",
+          "userId": "p2",
+          "username": "Player 2",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-guard",
+          "role": "WITCH",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 2,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p3",
+          "userId": "p3",
+          "username": "Player 3",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-guard",
+          "role": "HUNTER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 3,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p4",
+          "userId": "p4",
+          "username": "Player 4",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "female",
+          "gameId": "old-guard",
+          "role": "GUARD",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 4,
+          "statusEffects": [],
+          "isBot": false
+        },
+        {
+          "id": "p5",
+          "userId": "p5",
+          "username": "Player 5",
+          "displayName": null,
+          "avatar": null,
+          "characterVariant": "male",
+          "gameId": "old-guard",
+          "role": "VILLAGER",
+          "team": "VILLAGE",
+          "isAlive": true,
+          "isConnected": true,
+          "isReady": true,
+          "position": 5,
+          "statusEffects": [],
+          "isBot": false
+        }
+      ],
+      "createdAt": "1970-01-01T00:00:00.000Z",
+      "updatedAt": "1970-01-01T00:00:31.000Z"
+    },
+    "revision": 19,
+    "phaseRevision": 3,
+    "voteRound": 0,
+    "deadlineAt": 41000,
+    "phaseStartedAt": 31000,
+    "lastNow": 31000,
+    "actions": [],
+    "votes": [],
+    "revoteCandidates": [],
+    "lastVote": null,
+    "protectionHistory": [
+      {
+        "playerId": "p4",
+        "round": 1,
+        "targetId": "p3"
+      }
+    ],
+    "privateResults": [
+      {
+        "playerId": "p0",
+        "results": [
+          {
+            "type": "attack",
+            "round": 1,
+            "targetId": "p3",
+            "killed": false
+          }
+        ]
+      },
+      {
+        "playerId": "p1",
+        "results": [
+          {
+            "type": "investigation",
+            "round": 1,
+            "targetId": "p0",
+            "team": "WEREWOLF"
+          }
+        ]
+      },
+      {
+        "playerId": "p2",
+        "results": [
+          {
+            "type": "potion",
+            "round": 1,
+            "potion": "skip",
+            "targetId": null,
+            "saved": false
+          }
+        ]
+      },
+      {
+        "playerId": "p4",
+        "results": [
+          {
+            "type": "protection",
+            "round": 1,
+            "targetId": "p3",
+            "saved": true
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      {
+        "type": "night-result",
+        "message": "Everyone survived the night.",
+        "data": {
+          "deadPlayerIds": [],
+          "round": 1
+        }
+      }
+    ],
+    "winResult": null,
+    "receipts": [
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-49",
+          "matchId": "old-guard",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-49",
+          "duplicate": false,
+          "revision": 7,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-50",
+          "matchId": "old-guard",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-50",
+          "duplicate": false,
+          "revision": 8,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p2",
+        "command": {
+          "commandId": "fixture-51",
+          "matchId": "old-guard",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-51",
+          "duplicate": false,
+          "revision": 9,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p3",
+        "command": {
+          "commandId": "fixture-52",
+          "matchId": "old-guard",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-52",
+          "duplicate": false,
+          "revision": 10,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p4",
+        "command": {
+          "commandId": "fixture-53",
+          "matchId": "old-guard",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-53",
+          "duplicate": false,
+          "revision": 11,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p5",
+        "command": {
+          "commandId": "fixture-54",
+          "matchId": "old-guard",
+          "phaseRevision": 0,
+          "type": "ready",
+          "ready": true
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-54",
+          "duplicate": false,
+          "revision": 12,
+          "phaseRevision": 0
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-55",
+          "matchId": "old-guard",
+          "phaseRevision": 0,
+          "type": "start"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-55",
+          "duplicate": false,
+          "revision": 13,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p1",
+        "command": {
+          "commandId": "fixture-56",
+          "matchId": "old-guard",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "SEER_INVESTIGATE",
+          "targetId": "p0"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-56",
+          "duplicate": false,
+          "revision": 14,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p0",
+        "command": {
+          "commandId": "fixture-57",
+          "matchId": "old-guard",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "WEREWOLF_KILL",
+          "targetId": "p3"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-57",
+          "duplicate": false,
+          "revision": 15,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p4",
+        "command": {
+          "commandId": "fixture-58",
+          "matchId": "old-guard",
+          "phaseRevision": 1,
+          "type": "night-action",
+          "actionType": "GUARD_PROTECT",
+          "targetId": "p3"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-58",
+          "duplicate": false,
+          "revision": 16,
+          "phaseRevision": 1
+        }
+      },
+      {
+        "playerId": "p2",
+        "command": {
+          "commandId": "fixture-59",
+          "matchId": "old-guard",
+          "phaseRevision": 2,
+          "type": "witch-action",
+          "potion": "skip"
+        },
+        "result": {
+          "ok": true,
+          "commandId": "fixture-59",
+          "duplicate": false,
+          "revision": 18,
+          "phaseRevision": 2
+        }
+      }
+    ],
+    "pendingHunterShot": null,
+    "witchPotions": {
+      "playerId": "p2",
+      "healAvailable": true,
+      "poisonAvailable": true
+    },
+    "pendingWitchNight": null,
+    "cupidSelection": null,
+    "lovers": null
+  }
+}

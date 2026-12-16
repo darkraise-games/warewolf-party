@@ -1,0 +1,18 @@
+# Optional attachment for an existing gateway container on this Docker host.
+# The database and Redis stay on the project's default network only.
+services:
+  village:
+    networks:
+      default: {}
+      ingress:
+        aliases: [werewolf-game]
+  accounts:
+    networks:
+      default: {}
+      ingress:
+        aliases: [werewolf-accounts]
+
+networks:
+  ingress:
+    external: true
+    name: "${BETA_GATEWAY_NETWORK:?Set BETA_GATEWAY_NETWORK to your existing Docker network}"

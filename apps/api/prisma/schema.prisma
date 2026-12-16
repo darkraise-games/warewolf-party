@@ -1,0 +1,284 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(uuid())
+  username     String   @unique
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  displayName  String?  @map("display_name")
+  avatar       String?
+  stats        Json     @default("{}")
+  settings     Json     @default("{}")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  players          Player[]
+  hostedGames      Game[]          @relation("GameHost")
+  sentMessages     Message[]       @relation("MessageSender")
+  sentRequests     FriendRequest[] @relation("FriendRequestFrom")
+  receivedRequests FriendRequest[] @relation("FriendRequestTo")
+  friendsA         Friendship[]    @relation("FriendA")
+  friendsB         Friendship[]    @relation("FriendB")
+  createdNights    PartyNight[]    @relation("NightCreator")
+  publicRestrictions PublicRestriction[]
+
+  @@index([username])
+  @@index([email])
+  @@map("users")
+}
+
+model Game {
+  id        String   @id @default(uuid())
+  code      String   @unique
+  hostId    String   @map("host_id")
+  status    String   @default("LOBBY")
+  phase     String   @default("LOBBY")
+  round     Int      @default(0)
+  config    Json     @default("{}")
+  settings  Json     @default("{}")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  host     User        @relation("GameHost", fields: [hostId], references: [id])
+  players  Player[]
+  events   GameEvent[]
+  messages Message[]
+  rounds   Round[]
+  displayGrant DisplayGrant?
+  partyNightId String? @map("party_night_id")
+  partyNight PartyNight? @relation(fields: [partyNightId], references: [id], onDelete: SetNull)
+
+  @@index([code])
+  @@index([status])
+  @@index([hostId])
+  @@index([partyNightId])
+  @@map("games")
+}
+
+model Player {
+  id            String   @id @default(uuid())
+  userId        String   @map("user_id")
+  gameId        String   @map("game_id")
+  role          String?
+  team          String?
+  isAlive       Boolean  @default(true) @map("is_alive")
+  isConnected   Boolean  @default(true) @map("is_connected")
+  isReady       Boolean  @default(false) @map("is_ready")
+  position      Int      @default(0)
+  statusEffects Json     @default("[]") @map("status_effects")
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  user User @relation(fields: [userId], references: [id])
+  game Game @relation(fields: [gameId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, gameId])
+  @@index([gameId])
+  @@index([userId])
+  @@map("players")
+}
+
+model GameEvent {
+  id        String   @id @default(uuid())
+  gameId    String   @map("game_id")
+  type      String
+  round     Int
+  phase     String
+  actorId   String?  @map("actor_id")
+  targetId  String?  @map("target_id")
+  data      Json     @default("{}")
+  visibleTo String[] @map("visible_to")
+  timestamp DateTime @default(now())
+
+  // Relations
+  game Game @relation(fields: [gameId], references: [id], onDelete: Cascade)
+
+  @@index([gameId, timestamp])
+  @@index([gameId, round])
+  @@map("game_events")
+}
+
+model Message {
+  id        String   @id @default(uuid())
+  gameId    String   @map("game_id")
+  senderId  String   @map("sender_id")
+  content   String
+  type      String   @default("PLAYER")
+  channel   String   @default("ALL")
+  visibleTo String[] @map("visible_to")
+  timestamp DateTime @default(now())
+
+  // Relations
+  game   Game @relation(fields: [gameId], references: [id], onDelete: Cascade)
+  sender User @relation("MessageSender", fields: [senderId], references: [id])
+
+  @@index([gameId, timestamp])
+  @@index([gameId, channel])
+  @@map("messages")
+}
+
+model Round {
+  id          String    @id @default(uuid())
+  gameId      String    @map("game_id")
+  number      Int
+  nightStart  DateTime? @map("night_start")
+  nightEnd    DateTime? @map("night_end")
+  dayStart    DateTime? @map("day_start")
+  dayEnd      DateTime? @map("day_end")
+  eliminated  String[]  @default([])
+  killed      String[]  @default([])
+
+  // Relations
+  game Game @relation(fields: [gameId], references: [id], onDelete: Cascade)
+
+  @@unique([gameId, number])
+  @@index([gameId])
+  @@map("rounds")
+}
+
+model RoleReference {
+  id          String @id @default(uuid())
+  name        String @unique
+  team        String
+  category    String
+  edition     String
+  description String
+  abilities   Json   @default("[]")
+  nightOrder  Int    @default(0) @map("night_order")
+
+  @@map("role_references")
+}
+
+model FriendRequest {
+  id        String   @id @default(uuid())
+  fromId    String   @map("from_id")
+  toId      String   @map("to_id")
+  status    String   @default("pending")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  from User @relation("FriendRequestFrom", fields: [fromId], references: [id])
+  to   User @relation("FriendRequestTo", fields: [toId], references: [id])
+
+  @@unique([fromId, toId])
+  @@map("friend_requests")
+}
+
+model Friendship {
+  id        String   @id @default(uuid())
+  userAId   String   @map("user_a_id")
+  userBId   String   @map("user_b_id")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  // Relations
+  userA User @relation("FriendA", fields: [userAId], references: [id])
+  userB User @relation("FriendB", fields: [userBId], references: [id])
+
+  @@unique([userAId, userBId])
+  @@map("friendships")
+}
+
+model MatchmakingTicket {
+  userId    String   @id @map("user_id")
+  status    String   @default("WAITING")
+  gameId    String?  @map("game_id")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@index([status, createdAt])
+  @@map("matchmaking_tickets")
+}
+
+model PlayerBlock {
+  blockerId String   @map("blocker_id")
+  blockedId String   @map("blocked_id")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@id([blockerId, blockedId])
+  @@map("player_blocks")
+}
+
+model PlayerReport {
+  id         String   @id @default(uuid())
+  gameId     String   @map("game_id")
+  reporterId String   @map("reporter_id")
+  targetId   String   @map("target_id")
+  reason     String
+  detail     String
+  status     String   @default("OPEN")
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  @@unique([gameId, reporterId, targetId])
+  @@index([status, createdAt])
+  @@map("player_reports")
+}
+
+model PublicRestriction {
+  id        String    @id
+  userId    String    @map("user_id")
+  kind      String
+  reason    String
+  operator  String
+  expiresAt DateTime  @map("expires_at")
+  revokedAt DateTime? @map("revoked_at")
+  createdAt DateTime  @default(now()) @map("created_at")
+  user      User      @relation(fields: [userId], references: [id], onDelete: Restrict)
+
+  @@index([userId, kind, expiresAt])
+  @@map("public_restrictions")
+}
+
+model ModerationAction {
+  requestId     String   @id @map("request_id")
+  payloadHash   String   @map("payload_hash")
+  action        String
+  operator      String
+  reason        String
+  reportId      String?  @map("report_id")
+  targetId      String?  @map("target_id")
+  restrictionId String?  @map("restriction_id")
+  createdAt     DateTime @default(now()) @map("created_at")
+
+  @@index([reportId, createdAt])
+  @@map("moderation_actions")
+}
+
+model DisplayGrant {
+  id          String    @id @default(uuid())
+  gameId      String    @unique @map("game_id")
+  grantHash   String?   @unique @map("grant_hash")
+  sessionHash String?   @unique @map("session_hash")
+  expiresAt   DateTime  @map("expires_at")
+  revokedAt   DateTime? @map("revoked_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+  game        Game      @relation(fields: [gameId], references: [id], onDelete: Cascade)
+
+  @@map("display_grants")
+}
+
+model PartyNight {
+  id String @id @default(uuid())
+  createdBy String @map("created_by")
+  creationRequestId String @map("creation_request_id")
+  creationHash String @map("creation_hash")
+  facilitatorId String @map("facilitator_id")
+  data Json
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+  creator User @relation("NightCreator", fields: [createdBy], references: [id], onDelete: Restrict)
+  games Game[]
+  @@unique([createdBy, creationRequestId])
+  @@map("party_nights")
+}

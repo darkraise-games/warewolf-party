@@ -1,0 +1,12 @@
+**
+!package.json
+!pnpm-workspace.yaml
+!pnpm-lock.yaml
+!start.cjs
+!apps/api/package.json
+!apps/api/dist/**/*.js
+!apps/api/prisma/schema.prisma
+!apps/api/prisma/migrations/**/migration.sql
+!apps/api/prisma/migrations/migration_lock.toml
+!packages/shared/package.json
+!packages/shared/dist/index.js

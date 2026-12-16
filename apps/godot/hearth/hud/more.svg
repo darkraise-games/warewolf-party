@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 72 72">
+<defs>
+<linearGradient id="brass" x2="0%" y2="100%"><stop offset="0.000" stop-color="#fffac0"/><stop offset="0.333" stop-color="#ffe693"/><stop offset="0.667" stop-color="#f6b544"/><stop offset="1.000" stop-color="#d47d2c"/></linearGradient>
+</defs>
+<g fill="url(#brass)" stroke="#452119" stroke-linejoin="round" stroke-width="1.5"><circle cx="13" cy="36" r="7"/><circle cx="36" cy="36" r="7"/><circle cx="59" cy="36" r="7"/></g>
+</svg>

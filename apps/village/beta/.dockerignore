@@ -1,0 +1,5 @@
+**
+!host.cjs
+!web/
+!web/index.*
+!web/local.js

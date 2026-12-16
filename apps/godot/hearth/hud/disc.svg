@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 110 110">
+<defs>
+<linearGradient id="rim" x2="0%" y2="100%"><stop offset="0.000" stop-color="#fffaaf"/><stop offset="0.143" stop-color="#ffc06b"/><stop offset="0.286" stop-color="#ac541b"/><stop offset="0.429" stop-color="#ffe08a"/><stop offset="0.571" stop-color="#ffefbc"/><stop offset="0.714" stop-color="#d78438"/><stop offset="0.857" stop-color="#7a341a"/><stop offset="1.000" stop-color="#f2a043"/></linearGradient>
+<linearGradient id="sea" x2="0%" y2="100%"><stop offset="0.000" stop-color="#275863"/><stop offset="0.333" stop-color="#164151"/><stop offset="0.667" stop-color="#103349"/><stop offset="1.000" stop-color="#092033"/></linearGradient>
+</defs>
+<circle cx="55" cy="58" r="51" fill="#130f1c" opacity=".56"/>
+<circle cx="55" cy="54" r="50" fill="#672e13" stroke="#401c0e" stroke-width="3"/>
+<circle cx="55" cy="51" r="46" fill="url(#sea)" stroke="url(#rim)" stroke-width="8"/>
+<circle cx="55" cy="51" r="41" fill="none" stroke="#522912" stroke-width="2"/>
+<circle cx="55" cy="51" r="39" fill="none" stroke="#548487" stroke-width="1.6"/>
+<path d="M22 20Q51 -7 87 17" fill="none" stroke="#fff9cf" stroke-width="2"/>
+</svg>

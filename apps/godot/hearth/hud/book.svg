@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 72 72">
+<defs>
+<linearGradient id="brass" x2="0%" y2="100%"><stop offset="0.000" stop-color="#fffac0"/><stop offset="0.333" stop-color="#ffe693"/><stop offset="0.667" stop-color="#f6b544"/><stop offset="1.000" stop-color="#d47d2c"/></linearGradient>
+</defs>
+<g fill="url(#brass)" stroke="#452119" stroke-linejoin="round" stroke-width="1.5"><path d="M4 16Q22 12 36 21Q50 12 68 16V61Q51 57 36 66Q21 57 4 61Z"/>
+<path d="M9 11Q24 8 35 17V59Q24 50 9 53ZM63 11Q48 8 37 17V59Q48 50 63 53Z"/>
+<path d="M14 16Q23 14 30 19M42 19Q49 14 58 16" fill="none" stroke="#fff9cb" stroke-width="2"/></g>
+</svg>

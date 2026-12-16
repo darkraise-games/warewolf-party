@@ -1,0 +1,2834 @@
+{
+  "classic": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 7
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 7
+      }
+    ]
+  },
+  "hunter": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "DOCTOR",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ]
+  },
+  "witch": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ]
+  },
+  "cupid": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "CUPID",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 1
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "CUPID",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "CUPID",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "CUPID",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "CUPID",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "CUPID",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "CUPID",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ]
+  },
+  "tanner": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "TANNER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 1
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "TANNER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "TANNER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "TANNER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "TANNER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "TANNER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "TANNER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ]
+  },
+  "guard": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "GUARD",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 1
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "GUARD",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "GUARD",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "GUARD",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "GUARD",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "GUARD",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "GUARD",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ]
+  },
+  "knight": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "KNIGHT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 1
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "KNIGHT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "KNIGHT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "KNIGHT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "KNIGHT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "KNIGHT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "KNIGHT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ]
+  },
+  "idiot": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "IDIOT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 1
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "IDIOT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "IDIOT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "IDIOT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "IDIOT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "IDIOT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "IDIOT",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ]
+  },
+  "fortune-teller": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "FORTUNE_TELLER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 1
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "FORTUNE_TELLER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "FORTUNE_TELLER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "FORTUNE_TELLER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "FORTUNE_TELLER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "FORTUNE_TELLER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "FORTUNE_TELLER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ]
+  },
+  "defender": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "DEFENDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 1
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "DEFENDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "DEFENDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "DEFENDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "DEFENDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "DEFENDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "DEFENDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ]
+  },
+  "elder": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "ELDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 1
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "ELDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "ELDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "ELDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "ELDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "ELDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "ELDER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ]
+  },
+  "wolf-cub": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 0
+      },
+      {
+        "role": "WOLF_CUB",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 0
+      },
+      {
+        "role": "WOLF_CUB",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "WOLF_CUB",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "WOLF_CUB",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "WOLF_CUB",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "WOLF_CUB",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "WOLF_CUB",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ]
+  },
+  "beauty-werewolf": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 0
+      },
+      {
+        "role": "BEAUTY_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 0
+      },
+      {
+        "role": "BEAUTY_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "BEAUTY_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "BEAUTY_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "BEAUTY_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "BEAUTY_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "BEAUTY_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ]
+  },
+  "alpha-werewolf": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 0
+      },
+      {
+        "role": "ALPHA_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 0
+      },
+      {
+        "role": "ALPHA_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "ALPHA_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "ALPHA_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "ALPHA_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "ALPHA_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "ALPHA_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ]
+  },
+  "white-werewolf": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 0
+      },
+      {
+        "role": "WHITE_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 0
+      },
+      {
+        "role": "WHITE_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "WHITE_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "WHITE_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "WHITE_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "WHITE_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "WHITE_WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 6
+      }
+    ]
+  },
+  "little-girl": {
+    "6": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "LITTLE_GIRL",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 1
+      }
+    ],
+    "7": [
+      {
+        "role": "WEREWOLF",
+        "count": 1
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "LITTLE_GIRL",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "8": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "LITTLE_GIRL",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 2
+      }
+    ],
+    "9": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "LITTLE_GIRL",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 3
+      }
+    ],
+    "10": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "LITTLE_GIRL",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 4
+      }
+    ],
+    "11": [
+      {
+        "role": "WEREWOLF",
+        "count": 2
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "LITTLE_GIRL",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ],
+    "12": [
+      {
+        "role": "WEREWOLF",
+        "count": 3
+      },
+      {
+        "role": "SEER",
+        "count": 1
+      },
+      {
+        "role": "WITCH",
+        "count": 1
+      },
+      {
+        "role": "HUNTER",
+        "count": 1
+      },
+      {
+        "role": "LITTLE_GIRL",
+        "count": 1
+      },
+      {
+        "role": "VILLAGER",
+        "count": 5
+      }
+    ]
+  }
+}

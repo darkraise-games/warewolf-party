@@ -1,0 +1,169 @@
+id,mode,seats,deck,clients,difficulty,seed,phase,round,steps,winner,reason,survivors_reported,actions,votes,searches,statements
+281,web,3,quick,1,0,730280,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,1,1,0,1
+282,web,4,quick,1,1,730281,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,1,1,0,1
+283,web,5,quick,1,2,730282,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,2,1,0,1
+295,web,3,quick,1,0,730294,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,1,1,0,1
+296,web,4,quick,1,1,730295,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,1,1,0,1
+297,web,5,quick,1,2,730296,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,2,1,0,1
+309,web,3,quick,1,0,730308,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,1,1,0,1
+310,web,4,quick,1,1,730309,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,1,1,0,1
+311,web,5,quick,1,2,730310,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,1,1,0,1
+323,web,3,quick,1,0,730322,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,1,1,0,1
+324,web,4,quick,1,1,730323,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,1,1,0,1
+325,web,5,quick,1,2,730324,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,1,1,0,1
+337,web,3,quick,1,0,730336,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,1,1,0,1
+338,web,4,quick,1,1,730337,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,1,1,0,1
+339,web,5,quick,1,2,730338,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,1,1,0,1
+351,web,3,quick,1,0,730350,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,1,1,0,1
+352,web,4,quick,1,1,730351,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,2,1,0,1
+353,web,5,quick,1,2,730352,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,1,1,0,1
+365,web,3,quick,1,0,730364,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,1,1,0,1
+366,web,4,quick,1,1,730365,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,1,1,0,1
+367,web,5,quick,1,2,730366,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,1,1,0,1
+379,web,3,quick,1,0,730378,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,1,1,0,1
+380,web,4,quick,1,1,730379,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,1,0,1
+381,web,5,quick,1,2,730380,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,1,1,0,1
+393,web,3,quick,1,0,730392,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,1,1,0,1
+394,web,4,quick,1,1,730393,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,1,1,0,1
+395,web,5,quick,1,2,730394,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,1,1,0,1
+401,hosted,3,quick,3,0,730400,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+402,hosted,4,quick,2,1,730401,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,2,2,0,2
+403,hosted,5,quick,3,2,730402,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,4,3,0,2
+415,hosted,3,quick,2,0,730414,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,2,2,0,2
+416,hosted,4,quick,4,1,730415,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,5,4,0,2
+417,hosted,5,quick,2,2,730416,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,2,2,0,2
+429,hosted,3,quick,2,0,730428,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,2,2,0,2
+430,hosted,4,quick,2,1,730429,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,2,2,0,2
+431,hosted,5,quick,5,2,730430,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,6,5,0,2
+443,hosted,3,quick,3,0,730442,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+444,hosted,4,quick,2,1,730443,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,2,0,2
+445,hosted,5,quick,3,2,730444,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,4,3,0,2
+457,hosted,3,quick,2,0,730456,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,2,2,0,2
+458,hosted,4,quick,4,1,730457,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,5,4,0,2
+459,hosted,5,quick,2,2,730458,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,3,2,0,2
+471,hosted,3,quick,2,0,730470,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,2,2,0,2
+472,hosted,4,quick,2,1,730471,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,2,2,0,2
+473,hosted,5,quick,5,2,730472,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,6,5,0,2
+485,hosted,3,quick,3,0,730484,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+486,hosted,4,quick,2,1,730485,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,2,2,0,2
+487,hosted,5,quick,3,2,730486,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,4,3,0,2
+499,hosted,3,quick,2,0,730498,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,2,2,0,2
+500,hosted,4,quick,4,1,730499,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,5,4,0,2
+501,hosted,5,quick,2,2,730500,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,2,2,0,2
+513,hosted,3,quick,2,0,730512,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,2,2,0,2
+514,hosted,4,quick,2,1,730513,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,2,0,2
+515,hosted,5,quick,5,2,730514,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,6,5,0,2
+527,hosted,3,quick,3,0,730526,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+528,hosted,4,quick,2,1,730527,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,2,0,2
+529,hosted,5,quick,3,2,730528,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,3,3,0,2
+541,hosted,3,quick,2,0,730540,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,2,2,0,2
+542,hosted,4,quick,4,1,730541,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,5,4,0,2
+543,hosted,5,quick,2,2,730542,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,3,2,0,2
+555,hosted,3,quick,2,0,730554,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,2,2,0,2
+556,hosted,4,quick,2,1,730555,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,2,0,2
+557,hosted,5,quick,5,2,730556,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,6,5,0,2
+569,hosted,3,quick,3,0,730568,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+570,hosted,4,quick,2,1,730569,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,3,2,0,2
+571,hosted,5,quick,3,2,730570,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,4,3,0,2
+583,hosted,3,quick,2,0,730582,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,2,2,0,2
+584,hosted,4,quick,4,1,730583,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,5,4,0,2
+585,hosted,5,quick,2,2,730584,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,2,2,0,2
+597,hosted,3,quick,2,0,730596,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,2,2,0,2
+598,hosted,4,quick,2,1,730597,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,2,0,2
+599,hosted,5,quick,5,2,730598,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,6,5,0,2
+611,hosted,3,quick,3,0,730610,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+612,hosted,4,quick,2,1,730611,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,2,0,2
+613,hosted,5,quick,3,2,730612,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,3,3,0,2
+625,hosted,3,quick,2,0,730624,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,2,2,0,2
+626,hosted,4,quick,4,1,730625,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,5,4,0,2
+627,hosted,5,quick,2,2,730626,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,3,2,0,2
+639,hosted,3,quick,2,0,730638,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,2,2,0,2
+640,hosted,4,quick,2,1,730639,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,3,2,0,2
+641,hosted,5,quick,5,2,730640,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,6,5,0,2
+653,hosted,3,quick,3,0,730652,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+654,hosted,4,quick,2,1,730653,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,3,2,0,2
+655,hosted,5,quick,3,2,730654,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,5,3,3,0,2
+667,hosted,3,quick,2,0,730666,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,2,2,0,2
+668,hosted,4,quick,4,1,730667,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,3,5,4,0,2
+669,hosted,5,quick,2,2,730668,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,2,2,0,2
+681,hosted,3,quick,2,0,730680,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,2,2,0,2
+682,hosted,4,quick,2,1,730681,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,4,3,2,0,2
+683,hosted,5,quick,5,2,730682,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,4,6,5,0,2
+695,hosted,3,quick,3,0,730694,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+696,hosted,4,quick,2,1,730695,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,3,3,2,0,2
+697,hosted,5,quick,3,2,730696,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,4,3,3,0,2
+702,matched,3,quick,3,1,730701,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+706,matched,3,quick,3,1,730705,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+710,matched,3,quick,3,1,730709,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+714,matched,3,quick,3,1,730713,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+718,matched,3,quick,3,1,730717,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+722,matched,3,quick,3,1,730721,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+726,matched,3,quick,3,1,730725,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+730,matched,3,quick,3,1,730729,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+734,matched,3,quick,3,1,730733,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+738,matched,3,quick,3,1,730737,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+742,matched,3,quick,3,1,730741,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+746,matched,3,quick,3,1,730745,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+750,matched,3,quick,3,1,730749,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+754,matched,3,quick,3,1,730753,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+758,matched,3,quick,3,1,730757,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+762,matched,3,quick,3,1,730761,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+766,matched,3,quick,3,1,730765,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+770,matched,3,quick,3,1,730769,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+774,matched,3,quick,3,1,730773,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+778,matched,3,quick,3,1,730777,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+782,matched,3,quick,3,1,730781,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+786,matched,3,quick,3,1,730785,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+790,matched,3,quick,3,1,730789,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+794,matched,3,quick,3,1,730793,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+798,matched,3,quick,3,1,730797,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+802,matched,3,quick,3,1,730801,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+806,matched,3,quick,3,1,730805,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+810,matched,3,quick,3,1,730809,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+814,matched,3,quick,3,1,730813,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+818,matched,3,quick,3,1,730817,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+822,matched,3,quick,3,1,730821,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+826,matched,3,quick,3,1,730825,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+830,matched,3,quick,3,1,730829,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+834,matched,3,quick,3,1,730833,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+838,matched,3,quick,3,1,730837,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+842,matched,3,quick,3,1,730841,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+846,matched,3,quick,3,1,730845,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+850,matched,3,quick,3,1,730849,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+854,matched,3,quick,3,1,730853,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+858,matched,3,quick,3,1,730857,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+862,matched,3,quick,3,1,730861,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+866,matched,3,quick,3,1,730865,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+870,matched,3,quick,3,1,730869,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+874,matched,3,quick,3,1,730873,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+878,matched,3,quick,3,1,730877,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+882,matched,3,quick,3,1,730881,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+886,matched,3,quick,3,1,730885,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+890,matched,3,quick,3,1,730889,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+894,matched,3,quick,3,1,730893,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+898,matched,3,quick,3,1,730897,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+902,matched,3,quick,3,1,730901,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+906,matched,3,quick,3,1,730905,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+910,matched,3,quick,3,1,730909,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+914,matched,3,quick,3,1,730913,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+918,matched,3,quick,3,1,730917,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+922,matched,3,quick,3,1,730921,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+926,matched,3,quick,3,1,730925,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+930,matched,3,quick,3,1,730929,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+934,matched,3,quick,3,1,730933,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+938,matched,3,quick,3,1,730937,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+942,matched,3,quick,3,1,730941,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+946,matched,3,quick,3,1,730945,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+950,matched,3,quick,3,1,730949,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+954,matched,3,quick,3,1,730953,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+958,matched,3,quick,3,1,730957,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+962,matched,3,quick,3,1,730961,GAME_OVER,1,3,WEREWOLF,The ballot tied or everyone abstained. No player was eliminated; the Wolf wins.,3,3,3,0,2
+966,matched,3,quick,3,1,730965,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+970,matched,3,quick,3,1,730969,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+974,matched,3,quick,3,1,730973,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+978,matched,3,quick,3,1,730977,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+982,matched,3,quick,3,1,730981,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+986,matched,3,quick,3,1,730985,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2
+990,matched,3,quick,3,1,730989,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+994,matched,3,quick,3,1,730993,GAME_OVER,1,3,VILLAGE,The unique highest positive ballot eliminated the Wolf.,2,3,3,0,2
+998,matched,3,quick,3,1,730997,GAME_OVER,1,3,WEREWOLF,The ballot eliminated a village player. The Wolf wins.,2,3,3,0,2

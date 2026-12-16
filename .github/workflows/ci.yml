@@ -1,0 +1,29 @@
+name: Godot and services
+on:
+  pull_request:
+  push:
+    branches: [main, master, develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+          persist-credentials: false
+      - uses: ./.github/actions/setup-game
+      - run: pnpm --filter @warewolf-party/api exec prisma generate
+      - run: pnpm exec turbo run lint type-check test --no-daemon --concurrency=2
+        env:
+          NODE_ENV: test
+      - run: pnpm --filter @warewolf-party/api build
+      - run: pnpm game:verify
+      - run: pnpm game:export Web
+      - run: docker compose config --quiet
+      - run: python3 apps/village/release.py stage "$RUNNER_TEMP/context"

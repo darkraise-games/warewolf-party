@@ -1,0 +1,67 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build
+dist
+build
+.turbo
+*.tsbuildinfo
+.superpowers/
+
+# Local tooling and scratch files
+.claude/settings.local.json
+__pycache__/
+*.py[cod]
+nul
+
+# Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+*.p8
+*.mobileprovision
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+**/google_service_accounts/
+**/service-account*.json
+**/google-services.json
+**/GoogleService-Info.plist
+
+# IDE
+.vscode/settings.json
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage
+*.lcov
+playwright-report/
+test-results/
+
+# Signing and exports
+*.jks
+*.keystore
+*.apk
+*.aab
+*.ipa
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*

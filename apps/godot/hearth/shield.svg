@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72">
+<defs>
+<linearGradient id="brass" x2="0%" y2="100%"><stop stop-color="#fff6ba"/><stop offset=".23" stop-color="#ffce69"/><stop offset=".48" stop-color="#bf7131"/><stop offset=".72" stop-color="#ffe49a"/><stop offset="1" stop-color="#b56c2e"/></linearGradient>
+<linearGradient id="pine" x2="0%" y2="100%"><stop stop-color="#244e5c"/><stop offset=".55" stop-color="#103243"/><stop offset="1" stop-color="#0b2030"/></linearGradient>
+<linearGradient id="oak" x2="0%" y2="100%"><stop stop-color="#cf8050"/><stop offset=".18" stop-color="#915030"/><stop offset=".75" stop-color="#632e24"/><stop offset="1" stop-color="#381922"/></linearGradient>
+
+</defs>
+<path fill="url(#brass)" d="M5 15 36 3 67 15Q67 54 36 69 5 54 5 15"/><path fill="#1d3a4b" d="M13 20 36 11 59 20Q57 47 36 60 15 47 13 20"/><path fill="url(#brass)" d="M36 17 53 24Q52 43 36 54Z"/>
+</svg>

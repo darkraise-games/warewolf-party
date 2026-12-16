@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="48" viewBox="0 0 128 48">
+<defs>
+ <linearGradient id="metal" x2="0%" y2="100%">
+ <stop stop-color="#ffe398"/><stop offset=".45" stop-color="#bd884f"/><stop offset=".72" stop-color="#dba65f"/><stop offset="1" stop-color="#8a502c"/></linearGradient>
+ <linearGradient id="pine" x2="0%" y2="100%">
+ <stop stop-color="#295466"/><stop offset="1" stop-color="#112d3e"/></linearGradient>
+</defs>
+<path d="M1 10 10 1H118L127 10V38L118 47H10L1 38Z" fill="url(#pine)" stroke="url(#metal)" stroke-width="2"/>
+<path d="M4 11 12 4H116L124 11M4 37 12 44H116L124 37" fill="none" stroke="#071d2e" stroke-width="2"/>
+<path d="M12 6H116" stroke="#49717a"/>
+</svg>

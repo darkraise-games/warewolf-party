@@ -1,0 +1,5 @@
+packages:
+  - 'packages/shared'
+  - 'packages/game-engine'
+  - 'apps/api'
+  - 'apps/village'

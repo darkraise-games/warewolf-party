@@ -1,0 +1,76 @@
+name: Release beta server
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+  packages: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+          persist-credentials: false
+      - uses: ./.github/actions/setup-game
+
+      - name: Export game and compile accounts
+        run: |
+          pnpm game:export Web
+          pnpm --filter @warewolf-party/api exec prisma generate
+          pnpm --filter @warewolf-party/api build
+          python3 apps/village/release.py stage "$RUNNER_TEMP/context"
+
+      - name: Sign in to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish images and pin the Compose bundle to their digests
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          declare -A images
+          publish_image() {
+            local image="ghcr.io/${GITHUB_REPOSITORY,,}-$1"
+            local metadata="$RUNNER_TEMP/$1.json"
+            docker buildx build --platform linux/amd64 --push --metadata-file "$metadata" \
+              --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
+              --label "org.opencontainers.image.revision=$GITHUB_SHA" \
+              --label "org.opencontainers.image.version=$RELEASE_TAG" \
+              --tag "$image:$GITHUB_SHA" "$2"
+            local digest
+            digest=$(jq -er '."containerimage.digest" | select(test("^sha256:[0-9a-f]{64}$"))' "$metadata")
+            images[$1]="$image@$digest"
+          }
+          publish_image village "$RUNNER_TEMP/context"
+          publish_image accounts "$RUNNER_TEMP/context/accounts"
+          python3 apps/village/release.py bundle Werewolf-Lies-by-Firelight-Compose.zip "${images[village]}" "${images[accounts]}"
+
+      - name: Test the release as a fresh host
+        timeout-minutes: 8
+        run: |
+          unzip -q Werewolf-Lies-by-Firelight-Compose.zip -d "$RUNNER_TEMP/host"
+          cd "$RUNNER_TEMP/host"
+          docker compose config --format json | jq -e '
+            .name == "werewolf-beta" and
+            all(.services[]; .build == null) and
+            all(.services.village, .services.accounts; .image | contains("@sha256:"))'
+          BETA_GATEWAY_NETWORK=test docker compose -f compose.yaml -f compose.network.yaml config -q
+          export COMPOSE_PROJECT_NAME="wolfbetacheck$GITHUB_RUN_ID"
+          docker compose pull
+          docker compose up -d --no-build --wait --wait-timeout 120
+          node "$GITHUB_WORKSPACE/apps/village/check-beta.mjs"
+
+      - name: Attach verified Compose bundle to the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$RELEASE_TAG" Werewolf-Lies-by-Firelight-Compose.zip

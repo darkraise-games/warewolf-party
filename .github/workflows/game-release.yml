@@ -1,0 +1,25 @@
+name: Package Godot Web
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+          persist-credentials: false
+      - uses: ./.github/actions/setup-game
+      - run: pnpm game:export Web
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Werewolf-Lies-by-Firelight-Web
+          if-no-files-found: error
+          path: |
+            apps/godot/exports/web/
+            apps/village/notices/

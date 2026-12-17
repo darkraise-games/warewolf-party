@@ -1,17 +1,89 @@
-name: Release beta server
+name: Release server images
 
+# Every push or merge to main that passes CI publishes both service images to
+# Docker Hub, tests the pinned Compose bundle as a fresh host and creates a
+# GitHub Release with that bundle attached. Run it by hand to bump minor/major.
 on:
-  release:
-    types: [published]
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - 'README.md'
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: Version part to increase
+        type: choice
+        options: [patch, minor, major]
+        default: patch
 
 permissions:
-  contents: write
-  packages: write
+  contents: read
+
+# Releases run one at a time so two quick merges never claim the same version.
+concurrency:
+  group: server-release
+  cancel-in-progress: false
+
+env:
+  IMAGE_NAMESPACE: darkraise
+  VILLAGE_IMAGE: darkraise/warewolf-party-village
+  ACCOUNTS_IMAGE: darkraise/warewolf-party-accounts
 
 jobs:
-  release:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/ci.yml
+
+  version:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 5
+    outputs:
+      tag: ${{ steps.next.outputs.tag }}
+      version: ${{ steps.next.outputs.version }}
+      previous: ${{ steps.next.outputs.previous }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Choose the next version
+        id: next
+        env:
+          BUMP: ${{ inputs.bump || 'patch' }}
+        run: |
+          released=$(git tag --points-at HEAD --list 'v*')
+          if [ -n "$released" ]; then
+            echo "::notice::$GITHUB_SHA is already released as $released"
+            exit 0
+          fi
+          previous=$(git tag --list 'v*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -n1 || true)
+          if [ -z "$previous" ]; then
+            tag=v0.1.0
+          else
+            IFS=. read -r major minor patch <<< "${previous#v}"
+            case "$BUMP" in
+              major) tag="v$((major + 1)).0.0" ;;
+              minor) tag="v$major.$((minor + 1)).0" ;;
+              *) tag="v$major.$minor.$((patch + 1))" ;;
+            esac
+          fi
+          echo "Releasing $tag (previous: ${previous:-none})"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "version=${tag#v}" >> "$GITHUB_OUTPUT"
+          echo "previous=$previous" >> "$GITHUB_OUTPUT"
+
+  release:
+    needs: [verify, version]
+    if: needs.version.outputs.tag != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    env:
+      RELEASE_TAG: ${{ needs.version.outputs.tag }}
+      VERSION: ${{ needs.version.outputs.version }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,33 +98,55 @@ jobs:
           pnpm --filter @warewolf-party/api build
           python3 apps/village/release.py stage "$RUNNER_TEMP/context"
 
-      - name: Sign in to GHCR
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Sign in to Docker Hub
         uses: docker/login-action@v3
         with:
-          registry: ghcr.io
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
+          username: ${{ env.IMAGE_NAMESPACE }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
 
-      - name: Publish images and pin the Compose bundle to their digests
+      # Push by commit only. Version and latest tags move after the host test passes.
+      - name: Publish village image
+        id: village
+        uses: docker/build-push-action@v6
+        with:
+          context: ${{ runner.temp }}/context
+          platforms: linux/amd64
+          push: true
+          tags: ${{ env.VILLAGE_IMAGE }}:sha-${{ github.sha }}
+          labels: |
+            org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
+            org.opencontainers.image.revision=${{ github.sha }}
+            org.opencontainers.image.version=${{ env.VERSION }}
+          cache-from: type=gha,scope=village
+          cache-to: type=gha,mode=max,scope=village
+
+      - name: Publish accounts image
+        id: accounts
+        uses: docker/build-push-action@v6
+        with:
+          context: ${{ runner.temp }}/context/accounts
+          platforms: linux/amd64
+          push: true
+          tags: ${{ env.ACCOUNTS_IMAGE }}:sha-${{ github.sha }}
+          labels: |
+            org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
+            org.opencontainers.image.revision=${{ github.sha }}
+            org.opencontainers.image.version=${{ env.VERSION }}
+          cache-from: type=gha,scope=accounts
+          cache-to: type=gha,mode=max,scope=accounts
+
+      - name: Pin the Compose bundle to the image digests
         env:
-          RELEASE_TAG: ${{ github.event.release.tag_name }}
+          VILLAGE_DIGEST: ${{ steps.village.outputs.digest }}
+          ACCOUNTS_DIGEST: ${{ steps.accounts.outputs.digest }}
         run: |
-          declare -A images
-          publish_image() {
-            local image="ghcr.io/${GITHUB_REPOSITORY,,}-$1"
-            local metadata="$RUNNER_TEMP/$1.json"
-            docker buildx build --platform linux/amd64 --push --metadata-file "$metadata" \
-              --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
-              --label "org.opencontainers.image.revision=$GITHUB_SHA" \
-              --label "org.opencontainers.image.version=$RELEASE_TAG" \
-              --tag "$image:$GITHUB_SHA" "$2"
-            local digest
-            digest=$(jq -er '."containerimage.digest" | select(test("^sha256:[0-9a-f]{64}$"))' "$metadata")
-            images[$1]="$image@$digest"
-          }
-          publish_image village "$RUNNER_TEMP/context"
-          publish_image accounts "$RUNNER_TEMP/context/accounts"
-          python3 apps/village/release.py bundle Werewolf-Lies-by-Firelight-Compose.zip "${images[village]}" "${images[accounts]}"
+          for digest in "$VILLAGE_DIGEST" "$ACCOUNTS_DIGEST"; do
+            [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]] || { echo "::error::Bad image digest '$digest'"; exit 1; }
+          done
+          python3 apps/village/release.py bundle Werewolf-Lies-by-Firelight-Compose.zip \
+            "$VILLAGE_IMAGE@$VILLAGE_DIGEST" "$ACCOUNTS_IMAGE@$ACCOUNTS_DIGEST"
 
       - name: Test the release as a fresh host
         timeout-minutes: 8
@@ -69,8 +163,38 @@ jobs:
           docker compose up -d --no-build --wait --wait-timeout 120
           node "$GITHUB_WORKSPACE/apps/village/check-beta.mjs"
 
-      - name: Attach verified Compose bundle to the release
+      - name: Show service logs on failure
+        if: failure()
+        run: docker compose -p "wolfbetacheck$GITHUB_RUN_ID" logs --tail 120 || true
+
+      - name: Tag the verified images with the version and latest
+        env:
+          VILLAGE_DIGEST: ${{ steps.village.outputs.digest }}
+          ACCOUNTS_DIGEST: ${{ steps.accounts.outputs.digest }}
+        run: |
+          docker buildx imagetools create \
+            --tag "$VILLAGE_IMAGE:$VERSION" --tag "$VILLAGE_IMAGE:latest" "$VILLAGE_IMAGE@$VILLAGE_DIGEST"
+          docker buildx imagetools create \
+            --tag "$ACCOUNTS_IMAGE:$VERSION" --tag "$ACCOUNTS_IMAGE:latest" "$ACCOUNTS_IMAGE@$ACCOUNTS_DIGEST"
+
+      - name: Create the GitHub Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          RELEASE_TAG: ${{ github.event.release.tag_name }}
-        run: gh release upload "$RELEASE_TAG" Werewolf-Lies-by-Firelight-Compose.zip
+          PREVIOUS_TAG: ${{ needs.version.outputs.previous }}
+          VILLAGE_DIGEST: ${{ steps.village.outputs.digest }}
+          ACCOUNTS_DIGEST: ${{ steps.accounts.outputs.digest }}
+        run: |
+          cat > "$RUNNER_TEMP/notes.md" <<EOF
+          ## Server images
+
+          | Service | Image | Digest |
+          | --- | --- | --- |
+          | Game and Web client | \`$VILLAGE_IMAGE:$VERSION\` | \`$VILLAGE_DIGEST\` |
+          | Accounts | \`$ACCOUNTS_IMAGE:$VERSION\` | \`$ACCOUNTS_DIGEST\` |
+
+          Download **Werewolf-Lies-by-Firelight-Compose.zip**, extract it to a fresh folder and follow \`Deploy.md\`. The bundle pins both images by digest.
+
+          EOF
+          args=(--target "$GITHUB_SHA" --title "Server $RELEASE_TAG" --notes-file "$RUNNER_TEMP/notes.md" --generate-notes)
+          [ -n "$PREVIOUS_TAG" ] && args+=(--notes-start-tag "$PREVIOUS_TAG")
+          gh release create "$RELEASE_TAG" Werewolf-Lies-by-Firelight-Compose.zip "${args[@]}"

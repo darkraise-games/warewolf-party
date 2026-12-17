@@ -1,6 +1,6 @@
 # Werewolf: Lies by Firelight closed beta deployment
 
-For a Linux x86-64 Docker host, download **Werewolf-Lies-by-Firelight-Compose.zip** from the GitHub Release. The small ZIP contains Compose configuration, the startup script and this guide. Docker pulls the game (including the Web client) and account service from GitHub Container Registry (GHCR). Players joining by browser only need the game URL.
+For a Linux x86-64 Docker host, download **Werewolf-Lies-by-Firelight-Compose.zip** from the GitHub Release. The small ZIP contains Compose configuration, the startup script and this guide. Docker pulls the game (including the Web client) and account service from Docker Hub as `darkraise/warewolf-party-village` and `darkraise/warewolf-party-accounts`. Players joining by browser only need the game URL.
 
 ## Start the services
 
@@ -8,7 +8,7 @@ The existing gateway for **ww.quangtc.dev** handles DNS, certificates, HTTPS, se
 
 1. Use Docker Engine with current Compose v2 or Docker Desktop in Linux container mode. Extract the ZIP to an empty folder. Keep the hidden files. Run the commands from the folder containing `compose.yaml`.
 2. Pick the gateway location below. The default works for a gateway running directly on the Docker host. To change settings, copy `.env.example` to `.env` beside `compose.yaml`. Keep `BETA_DOMAIN=ww.quangtc.dev` for the included native clients.
-3. For private GHCR packages, give the deployment account read access to both packages. Run `docker login ghcr.io -u YOUR_GITHUB_USERNAME` once as the Docker operator. At the password prompt enter a [classic personal access token with only `read:packages`](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry). Keep it out of `.env`. Public packages allow anonymous pulls.
+3. Public Docker Hub repositories allow anonymous pulls. Sign in anyway to avoid the anonymous pull rate limit, or if the repositories are private. Run `docker login -u YOUR_DOCKER_HUB_USERNAME` once as the Docker operator. At the password prompt enter a [Docker Hub personal access token](https://docs.docker.com/security/for-developers/access-tokens/) with read-only access. Keep it out of `.env`.
 4. Pull the release and start the stack.
 
 ```sh
@@ -19,7 +19,7 @@ docker compose ps -a
 
 `village`, `accounts`, `postgres` and `redis` should be healthy. A successful `setup` exits with code 0. Account migrations run automatically. The operator password and ranking keys persist across updates.
 
-**Local build option** — The existing **Werewolf-Lies-by-Firelight-Host.zip** and **Werewolf-Lies-by-Firelight.zip** include Dockerfiles and build inputs. For these archives skip the GHCR login and pull steps and use `docker compose up -d --build --wait`. The first build downloads packages and Prisma engines. The latter ZIP also includes the Windows player.
+**Local build option** — The existing **Werewolf-Lies-by-Firelight-Host.zip** and **Werewolf-Lies-by-Firelight.zip** include Dockerfiles and build inputs. For these archives skip the Docker Hub login and pull steps and use `docker compose up -d --build --wait`. The first build downloads packages and Prisma engines. The latter ZIP also includes the Windows player.
 
 ## Connect the existing gateway
 
@@ -99,7 +99,7 @@ Before updating, pause matchmaking in the dashboard and let active rooms finish.
 umask 077
 for volume in $(docker volume ls -q --filter label=com.docker.compose.project=werewolf-beta)
 do
-  docker run --rm -v "$volume:/data:ro" node:22-bookworm tar -C /data -czf - . > "$volume.tgz" || exit 1
+  docker run --rm -v "$volume:/data:ro" node:22-bookworm-slim tar -C /data -czf - . > "$volume.tgz" || exit 1
 done
 ```
 
@@ -110,7 +110,7 @@ for archive in werewolf-beta_*.tgz
 do
   volume=${archive%.tgz}
   docker volume inspect "$volume" >/dev/null || exit 1
-  docker run --rm -i -v "$volume:/data" node:22-bookworm tar -C /data -xzf - < "$archive" || exit 1
+  docker run --rm -i -v "$volume:/data" node:22-bookworm-slim tar -C /data -xzf - < "$archive" || exit 1
 done
 ```
 
@@ -118,7 +118,7 @@ done
 
 ## Troubleshooting
 
-- **Pull denied** — Check the Docker operator's GHCR login and read access to both image packages. Keep the images referenced by older release ZIPs available for rollback.
+- **Pull denied or rate limited** — Check the Docker operator's Docker Hub login and read access to both image repositories. Keep the images referenced by older release ZIPs available for rollback.
 - **Port already allocated** — Stop standalone launchers or adjust the upstream ports. Check that your gateway uses the same ports.
 - **Web game opens but login fails** — Check the four API paths, the production hostname, path preservation and `docker compose logs --tail 60 accounts`. Direct port 17971 alone cannot serve browser accounts.
 - **WebSocket disconnects** — Verify the root WebSocket upgrade, original Host header, idle timeouts and tester policy.

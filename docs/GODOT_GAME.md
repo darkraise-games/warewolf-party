@@ -2,7 +2,7 @@
 
 ## Host the closed beta
 
-For prebuilt server images, extract **Werewolf-Lies-by-Firelight-Compose.zip** from a GitHub Release. Sign in to GHCR for private packages, then run `docker compose pull` and `docker compose up -d --no-build --wait`. The two local build ZIPs still support `docker compose up -d --build --wait`. Connect your existing gateway to the game on port 17971 and the account API on port 3000. Read [the server deployment guide](../apps/village/beta/Deploy.md) for routes, dashboard access, backups and updates. The Windows launchers below run a separate standalone host. Stop one host before starting the other.
+For prebuilt server images, extract **Werewolf-Lies-by-Firelight-Compose.zip** from a GitHub Release. The images come from Docker Hub (`darkraise/warewolf-party-village` and `darkraise/warewolf-party-accounts`). Run `docker compose pull` and `docker compose up -d --no-build --wait`. The two local build ZIPs still support `docker compose up -d --build --wait`. Connect your existing gateway to the game on port 17971 and the account API on port 3000. Read [the server deployment guide](../apps/village/beta/Deploy.md) for routes, dashboard access, backups and updates. The Windows launchers below run a separate standalone host. Stop one host before starting the other.
 
 ## Choose a language
 

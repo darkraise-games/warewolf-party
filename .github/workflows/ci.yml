@@ -1,8 +1,10 @@
 name: Godot and services
 on:
   pull_request:
+  # Pushes to main run these checks inside server-release.yml before publishing.
   push:
-    branches: [main, master, develop]
+    branches: [master, develop]
+  workflow_call:
   workflow_dispatch:
 
 permissions:

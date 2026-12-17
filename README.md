@@ -57,4 +57,4 @@ pnpm.cmd game:export Windows Web Android
 python apps/village/archive.py
 ```
 
-Publishing a GitHub Release builds two Linux images in GHCR and attaches a tested Compose bundle. The [deployment guide](apps/village/beta/Deploy.md) explains how to install and upgrade that bundle. The manual Web workflow produces a downloadable artifact. No workflow deploys to a running host.
+Every push or merge to `main` that passes CI builds the two Linux server images, pushes them to Docker Hub as `darkraise/warewolf-party-village` and `darkraise/warewolf-party-accounts`, tests a digest-pinned Compose bundle as a fresh host and then creates a GitHub Release (`vX.Y.Z`, patch bump by default) with that bundle attached. Run **Release server images** manually to bump the minor or major version. Images carry the version, `latest` and `sha-<commit>` tags. The workflow needs a `DOCKERHUB_TOKEN` repository secret: a Docker Hub access token for `darkraise` with read and write access. The [deployment guide](apps/village/beta/Deploy.md) explains how to install and upgrade that bundle. The manual Web workflow produces a downloadable artifact. No workflow deploys to a running host.

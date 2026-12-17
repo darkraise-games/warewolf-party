@@ -1,4 +1,4 @@
-FROM node:22-bookworm
+FROM node:22-bookworm-slim
 WORKDIR /game
 RUN mkdir /community && chown node:node /community
 COPY host.cjs ./

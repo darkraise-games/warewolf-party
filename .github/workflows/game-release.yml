@@ -10,13 +10,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           lfs: true
           persist-credentials: false
       - uses: ./.github/actions/setup-game
       - run: pnpm game:export Web
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: Werewolf-Lies-by-Firelight-Web
           if-no-files-found: error
